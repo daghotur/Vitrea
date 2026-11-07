@@ -1,0 +1,72 @@
+diff --git a/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java b/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java
+index 3a7ef7e9..e1f1ee2b 100644
+--- a/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java
++++ b/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java
+@@ -5,15 +5,13 @@ import com.gtnewhorizons.angelica.glsm.GLESCaps;
+ import com.gtnewhorizons.angelica.glsm.RenderSystem;
+ import com.gtnewhorizons.angelica.glsm.backend.DebugMessageHandler;
+ import com.gtnewhorizons.angelica.glsm.backend.MainThreadPump;
+-import com.gtnewhorizons.retrofuturabootstrap.MainStartOnFirstThread;
++import com.cleanroommc.lwjgly.LWJGLY;
+ import com.gtnewhorizons.angelica.glsm.GLScreenCapture;
+ import com.gtnewhorizons.angelica.glsm.backend.RenderBackend;
+ import com.gtnewhorizons.angelica.glsm.backend.ScreenCapture;
+ import com.gtnewhorizons.angelica.glsm.backend.VSyncMode;
+-import me.eigenraven.lwjgl3ify.api.Lwjgl3Aware;
+-import me.eigenraven.lwjgl3ify.client.MainThreadExec;
++import top.outlands.foundation.boot.MainThreadExecutor;
+ import org.lwjgl.PointerBuffer;
+-import org.lwjglx.Lwjgl3ifyEventLoop;
+ import org.apache.logging.log4j.LogManager;
+ import org.apache.logging.log4j.Logger;
+ import org.lwjgl.opengl.ARBClearTexture;
+@@ -51,7 +49,6 @@ import org.lwjgl.sdl.SDLVideo;
+ import org.lwjgl.system.JNI;
+ import org.lwjgl.system.MemoryStack;
+ import org.lwjgl.system.MemoryUtil;
+-import org.lwjglx.opengl.Display;
+ 
+ import java.nio.Buffer;
+ import java.nio.ByteBuffer;
+@@ -69,9 +66,9 @@ import java.util.concurrent.ConcurrentLinkedQueue;
+ /**
+  * LWJGL3 GL implementation of {@link RenderBackend}.
+  *
+- * NOTE: This is _not_ redirected by lwjgl3ify at runtime and targets lwjgl3 directly
++ * Cleanroom window and event integration; GL calls target LWJGL 3 directly.
++ * The GLSM redirector excludes this package.
+  */
+-@Lwjgl3Aware
+ public final class Lwjgl3GLRenderBackend extends RenderBackend {
+     private static final Logger LOGGER = LogManager.getLogger("Lwjgl3GLRenderBackend");
+ 
+@@ -219,7 +216,7 @@ public final class Lwjgl3GLRenderBackend extends RenderBackend {
+ 
+     @Override
+     protected long queryRefreshPeriodNanos() {
+-        final long window = Display.getWindow();
++        final long window = LWJGLY.windowBridge().handle();
+         final int displayId = window == 0 ? SDLVideo.SDL_GetPrimaryDisplay() : SDLVideo.SDL_GetDisplayForWindow(window);
+         if (displayId == 0) return 0L;
+         final SDL_DisplayMode mode = SDLVideo.SDL_GetCurrentDisplayMode(displayId);
+@@ -233,7 +230,7 @@ public final class Lwjgl3GLRenderBackend extends RenderBackend {
+     }
+ 
+     private static final class Pump {
+-        static final MainThreadPump INSTANCE = new MainThreadPump(MainStartOnFirstThread.instance(), MainThreadExec::isMainThread, Lwjgl3ifyEventLoop::pumpEvents, MainThreadPump::pollInput);
++        static final MainThreadPump INSTANCE = new MainThreadPump(MainThreadExecutor::post, MainThreadExecutor::isMainThread, () -> LWJGLY.windowBridge().pump(), MainThreadPump::pollInput);
+     }
+ 
+     @Override
+@@ -568,6 +565,11 @@ public final class Lwjgl3GLRenderBackend extends RenderBackend {
+         GL11C.glTexImage2D(target, level, internalFormat, width, height, border, format, type, pixels);
+     }
+ 
++    @Override
++    public void texBuffer(int target, int internalFormat, int buffer) {
++        GL31C.glTexBuffer(target, internalFormat, buffer);
++    }
++
+     @Override
+     public void texImage2D(int target, int level, int internalFormat, int width, int height, int border, int format, int type, DoubleBuffer pixels) {
+         GL11C.glTexImage2D(target, level, internalFormat, width, height, border, format, type, pixels);

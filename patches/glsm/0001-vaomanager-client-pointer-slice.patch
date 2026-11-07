@@ -1,0 +1,14 @@
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/VAOManager.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/VAOManager.java
+index 958d5b67..aa72cc13 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/VAOManager.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/VAOManager.java
+@@ -376,7 +376,8 @@ public final class VAOManager {
+         a.offset = offset;
+         a.vboId = vboId;
+         a.epoch = bufferEpoch;
+-        a.clientPointer = pointer;
++        // GL takes a client array's address at gl*Pointer time; the caller may move position() before the draw
++        a.clientPointer = pointer == null ? null : pointer.slice().order(pointer.order());
+         if (wasClient != a.isClientSide()) clientSideEnabledCount += wasClient ? -1 : 1;
+         touch();
+     }

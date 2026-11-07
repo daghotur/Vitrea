@@ -1,0 +1,6 @@
+# Jar entries are compared byte for byte with the tested reference, so text keeps LF everywhere.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.jpg binary

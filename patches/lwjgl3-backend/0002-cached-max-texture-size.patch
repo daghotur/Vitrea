@@ -1,0 +1,52 @@
+--- a/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java
++++ b/lwjgl3-backend/src/main/java/com/gtnewhorizons/angelica/lwjgl3/Lwjgl3GLRenderBackend.java
+@@ -73,6 +73,7 @@
+     private static final Logger LOGGER = LogManager.getLogger("Lwjgl3GLRenderBackend");
+ 
+     private GLCapabilities caps;
++    private volatile int maxTextureSize;
+     private GLDebugMessageCallback debugCallback;
+     private boolean debugOutputActive;
+     private boolean amdShaderSourceWorkaround;
+@@ -85,6 +86,7 @@
+     @Override
+     public void init() {
+         caps = GL.getCapabilities();
++        maxTextureSize = GL11C.glGetInteger(GL11C.GL_MAX_TEXTURE_SIZE);
+         if (GLStateManager.isWindows()) {
+             final String vendor = GL11C.glGetString(GL11C.GL_VENDOR);
+             if (vendor != null) {
+@@ -105,6 +107,7 @@
+ 
+     @Override
+     public void shutdown() {
++        maxTextureSize = 0;
+         stopFileDrop();
+     }
+ 
+@@ -1593,12 +1596,25 @@
+ 
+     @Override
+     public int getInteger(int pname) {
++        if (pname == GL11C.GL_MAX_TEXTURE_SIZE) return textureLimit();
+         return GL11C.glGetInteger(pname);
+     }
+ 
+     @Override
+     public void getInteger(int pname, IntBuffer params) {
++        if (pname == GL11C.GL_MAX_TEXTURE_SIZE) {
++            params.put(params.position(), textureLimit());
++            return;
++        }
+         GL11C.glGetIntegerv(pname, params);
++    }
++
++    private int textureLimit() {
++        final int value = maxTextureSize;
++        if (value <= 0) {
++            throw new IllegalStateException("GL_MAX_TEXTURE_SIZE queried before backend initialization or after shutdown");
++        }
++        return value;
+     }
+ 
+     @Override

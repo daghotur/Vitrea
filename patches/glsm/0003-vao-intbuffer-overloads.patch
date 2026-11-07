@@ -1,0 +1,19 @@
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMVertexInput.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMVertexInput.java
+index d302fb7c..c030c62a 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMVertexInput.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMVertexInput.java
+@@ -639,6 +639,14 @@ public final class GLSMVertexInput {
+         return RENDER_BACKEND.genVertexArrays();
+     }
+ 
++    public static void glGenVertexArrays(IntBuffer arrays) {
++        for (int i = arrays.position(); i < arrays.limit(); i++) arrays.put(i, glGenVertexArrays());
++    }
++
++    public static void glDeleteVertexArrays(IntBuffer arrays) {
++        for (int i = arrays.position(); i < arrays.limit(); i++) glDeleteVertexArrays(arrays.get(i));
++    }
++
+     public static boolean glIsVertexArray(int array) {
+         rejectExitCapture();
+         return RENDER_BACKEND.isVertexArray(array);

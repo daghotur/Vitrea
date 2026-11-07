@@ -1,0 +1,14 @@
+[{
+  "modid": "glsmspike",
+  "name": "Vitrea Core",
+  "description": "GLSM OpenGL state manager with a native LWJGL 3 / OpenGL 3.3 core render backend for Cleanroom 1.12.2. The base of Vitrea.",
+  "version": "${version}",
+  "mcversion": "1.12.2",
+  "url": "https://github.com/daghotur/Vitrea",
+  "updateUrl": "",
+  "authorList": ["daghotur"],
+  "credits": "GLSM and the LWJGL 3 backend come from Angelica by GTNewHorizons. Runs on Cleanroom with Celeritas by embeddedt.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}]

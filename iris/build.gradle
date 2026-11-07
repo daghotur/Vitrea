@@ -1,0 +1,130 @@
+// Vitrea: Iris from Angelica 2.2.44 adapted to Cleanroom 1.12.2 (modid iriscr), on top of Vitrea Core and Celeritas.
+// ../build is filled by ../build.py; ../core must be built first, this module compiles against its jar.
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '1.4.2'
+}
+
+def vitrea = new Properties()
+file('../vitrea.properties').withInputStream { vitrea.load(it) }
+
+group = 'vitrea'
+version = vitrea.version
+base { archivesName = 'vitrea' }
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(21))
+        vendor.set(JvmVendorSpec.AZUL)
+    }
+}
+
+minecraft {
+    mcVersion = '1.12.2'
+    username = 'Developer'
+}
+
+repositories {
+    maven { url 'https://maven.minecraftforge.net' }
+    maven { url 'https://maven.cleanroommc.com' }
+    maven { url 'https://nexus.gtnewhorizons.com/repository/public/' }
+}
+
+// Order matters: the first jar on the classpath wins for duplicated classes.
+def dep = { name -> file("../build/deps/${name}") }
+def localJars = [
+        file('../core/build/rfg/recompiled_minecraft-1.12.2.jar'),
+        file("../core/build/libs/vitrea-core-${version}.jar"),
+        file('../build/upstream/celeritas-forge-mc12.2-2.5.0-dev.jar'),
+        dep('GTNHLib-0.11.36-dev.jar'),
+        dep('lwjgl-2.9.4-nightly-20150209.jar'),
+        dep('lwjgl-3.4.3.jar'),
+        dep('lwjgl-opengl-3.4.3.jar'),
+        dep('lwjgly-2.3.0.jar'),
+        dep('guava-33.6.0-jre.jar'),
+        dep('gson-2.14.0.jar'),
+        dep('fastutil-8.5.13.jar'),
+        dep('log4j-api-2.26.0.jar'),
+        dep('commons-io-2.11.0.jar'),
+        dep('commons-lang3-3.20.0.jar'),
+        dep('jspecify-1.0.0.jar'),
+        dep('annotations-24.1.0.jar'),
+        dep('lombok-1.18.44.jar'),
+        dep('mixinextras-common-0.5.6.jar'),
+        dep('mixinbooter-9.1.jar'),
+        dep('asm-9.10.1.jar'),
+        dep('jsr305-3.0.2.jar'),
+        dep('launchwrapper-1.12.jar'),
+]
+def excluded = file('excluded-sources.txt').readLines('UTF-8').findAll { it.trim() }
+sourceSets.main.java.exclude(excluded)
+
+// The checks see the mod classes and localJars only: Minecraft's own libraries (log4j 2.8, guava 21)
+// would shadow the Cleanroom versions the port is written against.
+sourceSets {
+    checks {
+        java {
+            srcDir 'src/checks/java'
+            include 'net/coderbot/iris/shaderpack/PortDataChecks.java'
+        }
+        compileClasspath = sourceSets.main.output.classesDirs + files(localJars)
+        runtimeClasspath = output + sourceSets.main.output.classesDirs + files(localJars) +
+                files(dep('log4j-core-2.26.0.jar'))
+    }
+}
+
+dependencies {
+    compileOnly files(localJars)
+    annotationProcessor files(localJars.findAll { it.name.startsWith('lombok-') || it.name.startsWith('mixinextras-common-') })
+    def mixinSpec = modUtils.enableMixins('zone.rong:mixinbooter:9.1', 'mixins.iris-cr.refmap.json')
+    compileOnly(mixinSpec) { transitive = false }
+    annotationProcessor(mixinSpec) { transitive = false }
+    annotationProcessor 'org.ow2.asm:asm-debug-all:5.2'
+    annotationProcessor 'com.google.guava:guava:30.0-jre'
+    annotationProcessor 'com.google.code.gson:gson:2.8.9'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '2000']
+}
+tasks.named('compileChecksJava') {
+    options.compilerArgs += ['-proc:none']
+}
+
+jar {
+    manifest {
+        attributes('FMLCorePlugin': 'iriscr.core.IrisCrCoremod',
+                   'FMLCorePluginContainsFMLMod': 'true', 'ForceLoadAsMod': 'true')
+    }
+    from(files('../LICENSE', '../COPYING', '../NOTICE.md')) { into 'META-INF' }
+    from('upstream-manifest.json') { into 'META-INF' }
+    from('resource-manifest.json') { into 'META-INF' }
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('mcmod.info') { expand version: project.version }
+}
+
+// Behavioural checks of the port against real mapped Minecraft classes: no game, no GPU, no network.
+tasks.register('checkPortData', JavaExec) {
+    group = 'verification'
+    classpath = sourceSets.checks.runtimeClasspath
+    mainClass = 'net.coderbot.iris.shaderpack.PortDataChecks'
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(21)
+        vendor = JvmVendorSpec.AZUL
+    }
+    systemProperty 'java.awt.headless', 'true'
+    systemProperty 'log4j2.configurationFile', file('src/checks/resources/log4j2.xml').absolutePath
+    timeout = java.time.Duration.ofMinutes(2)
+}
+tasks.named('check') { dependsOn tasks.named('checkPortData') }
+
+// Stable entry order in the jar RFG reobfuscates; build.py fixes the timestamps of the result.
+// Only this task: re-packing RFG's own Minecraft jars breaks reobf lookups in a running daemon.
+tasks.named('jar') {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

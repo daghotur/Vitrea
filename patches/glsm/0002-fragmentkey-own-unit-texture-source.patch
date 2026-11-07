@@ -1,0 +1,32 @@
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/FragmentKey.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/FragmentKey.java
+index ba6f5ca..e0c3359 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/FragmentKey.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/ffp/FragmentKey.java
+@@ -210,13 +210,13 @@ public final class FragmentKey {
+ 
+             for (int a = 0; a < maxArgs; a++) {
+                 if (a < numArgsRgb) {
+-                    final int srcR = encodeSource(envState.sourceRgb[a]);
++                    final int srcR = encodeSource(envState.sourceRgb[a], unitIndex);
+                     final int opR = encodeOperand(envState.operandRgb[a]);
+                     bits |= ((long) ((srcR & 0x7) | ((opR & 0x3) << 3))) << (U_ARG0_RGB + a * 5);
+                     if (srcR == SRC_CONSTANT) needsEnvColor = true;
+                 }
+                 if (a < numArgsAlpha) {
+-                    final int srcA = encodeSource(envState.sourceAlpha[a]);
++                    final int srcA = encodeSource(envState.sourceAlpha[a], unitIndex);
+                     final int opA = encodeOperand(envState.operandAlpha[a]);
+                     bits |= ((long) ((srcA & 0x7) | ((opA & 0x3) << 3))) << (U_ARG0_ALPHA + a * 5);
+                     if (srcA == SRC_CONSTANT) needsEnvColor = true;
+@@ -350,6 +350,11 @@ public final class FragmentKey {
+         };
+     }
+ 
++    /** GL_TEXTUREn naming the unit itself is GL_TEXTURE (ARB_texture_env_crossbar); other units still fall back. */
++    static int encodeSource(int glSource, int unitIndex) {
++        return glSource == GL13.GL_TEXTURE0 + unitIndex ? SRC_TEXTURE : encodeSource(glSource);
++    }
++
+     static int encodeSource(int glSource) {
+         return switch (glSource) {
+             case GL11.GL_TEXTURE       -> SRC_TEXTURE;

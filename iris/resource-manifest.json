@@ -1,0 +1,43 @@
+{
+  "source": "e46eb46343e89c6d331290ed3d0a56eebe264be6",
+  "resources": [
+    {
+      "path": "src/main/resources/assets/iris/textures/gui/widgets.png",
+      "upstream": "src/main/resources/assets/iris/textures/gui/widgets.png",
+      "upstream_sha256": "0e1eeacf2c1dd29326a57781310f7f7c9d82624de02f611e0a606706653cba34",
+      "mode": "copy"
+    },
+    {
+      "path": "src/main/resources/assets/angelica/shaders/centerDepth.vsh",
+      "upstream": "src/main/resources/assets/angelica/shaders/centerDepth.vsh",
+      "upstream_sha256": "546e38d13bcc53c3b0612ad7140ff30069727f6d4ac5ea36305886f1406d41ba",
+      "mode": "copy"
+    },
+    {
+      "path": "src/main/resources/assets/angelica/shaders/centerDepth.fsh",
+      "upstream": "src/main/resources/assets/angelica/shaders/centerDepth.fsh",
+      "upstream_sha256": "4de27a468105f64176c34d25eae46f391d7a4cf8f04f4305db415be8c96ba14c",
+      "mode": "copy"
+    },
+    {
+      "path": "src/main/resources/assets/iris/lang/en_us.lang",
+      "upstream": "src/main/resources/assets/angelica/lang/en_US.lang",
+      "upstream_sha256": "08183831011bdcc23852d19d60cc861bd1c066fb8ef01b6d7e7f9bba4a8063b0",
+      "mode": "Iris translation keys only",
+      "lines": 71
+    },
+    {
+      "path": "src/main/resources/assets/iris/lang/ru_ru.lang",
+      "upstream": "src/main/resources/assets/angelica/lang/ru_RU.lang",
+      "upstream_sha256": "4ca9ec2b3e91183517efe85d457b907ad5536cdfd85ed7fdea98ede0a5b567c9",
+      "mode": "Iris translation keys only",
+      "lines": 53
+    }
+  ],
+  "port_resources": [
+    {
+      "path": "src/main/resources/pack.mcmeta",
+      "purpose": "Native Minecraft 1.12.2 resource format; lowercase locale names"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8.3",
+  "package": "glsmspike.mixin",
+  "refmap": "mixins.glsmspike-cr.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": [
+    "GlsmInitMixin",
+    "cr.CrDisplayHookMixin",
+    "cr.CrFrameHookMixin"
+  ],
+  "server": []
+}

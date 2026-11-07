@@ -1,0 +1,85 @@
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMTextures.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMTextures.java
+index aa6d11a2..3d4c0caf 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMTextures.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/GLSMTextures.java
+@@ -56,6 +56,13 @@ public final class GLSMTextures {
+ 
+     public static long texBindMisses;
+ 
++    /** The attachment belongs to the bound buffer texture; this does not change either binding point. */
++    public static void glTexBuffer(int target, int internalformat, int buffer) {
++        rejectExitCapture();
++        beforeUncapturedStateChange();
++        RENDER_BACKEND.texBuffer(target, internalformat, buffer);
++    }
++
+ 
+     public static int getMaxBoundTextureUnit() {
+         return ctx().maxBoundTextureUnit;
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/Lwjgl2GLRenderBackend.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/Lwjgl2GLRenderBackend.java
+index 7ed88b33..a385b39c 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/Lwjgl2GLRenderBackend.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/Lwjgl2GLRenderBackend.java
+@@ -429,6 +429,11 @@ public final class Lwjgl2GLRenderBackend extends RenderBackend {
+         GL13.glActiveTexture(texture);
+     }
+ 
++    @Override
++    public void texBuffer(int target, int internalFormat, int buffer) {
++        GL31.glTexBuffer(target, internalFormat, buffer);
++    }
++
+     @Override
+     public void texImage2D(int target, int level, int internalFormat, int width, int height, int border, int format, int type, ByteBuffer pixels) {
+         GL11.glTexImage2D(target, level, internalFormat, width, height, border, format, type, pixels);
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/RenderBackend.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/RenderBackend.java
+index cc488f05..9295213f 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/RenderBackend.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/backend/RenderBackend.java
+@@ -355,6 +355,10 @@ public abstract class RenderBackend {
+     public abstract void deleteTextures(int texture);
+     public abstract void bindTexture(int target, int texture);
+     public abstract void activeTexture(int texture);
++    public void texBuffer(int target, int internalFormat, int buffer) {
++        throw new UnsupportedOperationException("Texture buffers are not supported by " + getName());
++    }
++
+     public abstract void texImage2D(int target, int level, int internalFormat, int width, int height, int border, int format, int type, ByteBuffer pixels);
+     public abstract void texImage2D(int target, int level, int internalFormat, int width, int height, int border, int format, int type, DoubleBuffer pixels);
+     public abstract void texImage2D(int target, int level, int internalFormat, int width, int height, int border, int format, int type, FloatBuffer pixels);
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMOwners.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMOwners.java
+index 8201d07a..f93e5e1d 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMOwners.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMOwners.java
+@@ -139,7 +139,7 @@ final class GLSMOwners {
+             "glDeleteSamplers", "glDeleteTextures", "glGenSamplers", "glGenTextures", "glGenerateMipmap",
+             "glGetTexImage", "glGetTexLevelParameteri", "glGetTexParameterf", "glGetTexParameteri", "glIsSampler",
+             "glIsTexture", "glPixelStoref", "glPixelStorei", "glSamplerParameterf", "glSamplerParameteri",
+-            "glTexImage1D", "glTexImage2D", "glTexImage3D", "glTexParameter", "glTexParameterf", "glTexParameteri",
++            "glTexBuffer", "glTexImage1D", "glTexImage2D", "glTexImage3D", "glTexParameter", "glTexParameterf", "glTexParameteri",
+             "glTexStorage2D", "glTexSubImage1D", "glTexSubImage2D", "glTexSubImage3D", "lookupTexParameteri",
+             "markTextureAsAtlas", "remapTexClamp", "remapTexClampBuffer", "remapTexImageForGLES",
+             "restorePixelPackState", "restorePixelUnpackState", "setActiveTexture", "setFilter", "setTextureSupersamplingSamples",
+diff --git a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.java b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.java
+index c0691bac..7ce48e62 100644
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/redirect/GLSMRedirector.java
+@@ -554,6 +554,7 @@ public class GLSMRedirector {
+             .add("glEnablei")
+             .add("glDisablei");
+         final var gl31 = RedirectMap.newMap()
++            .add("glTexBuffer")
+             .add("glDrawElementsInstanced")
+             .add("glDrawArraysInstanced")
+             .add("glCopyBufferSubData")
+@@ -808,6 +809,10 @@ public class GLSMRedirector {
+             .add("glGetBufferParameteriARB", "glGetBufferParameteri")
+             .add("glGetBufferParameterivARB", "glGetBufferParameteriv");
+         methodRedirects.put(ARBBufferObject, arbBufferObject);
++        methodRedirects.put("org/lwjgl/opengl/ARBTextureBufferObject", RedirectMap.newMap()
++            .add("glTexBufferARB", "glTexBuffer"));
++        methodRedirects.put("org/lwjgl/opengl/EXTTextureBufferObject", RedirectMap.newMap()
++            .add("glTexBufferEXT", "glTexBuffer"));
+         methodRedirects.put(ARBVertexBufferObject, arbBufferObject);
+         methodRedirects.put(ARBBufferStorage, RedirectMap.newMap()
+             .add("glBufferStorage")

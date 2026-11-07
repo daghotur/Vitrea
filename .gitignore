@@ -1,0 +1,20 @@
+# build outputs and pinned inputs fetched by build.py
+/build/
+/dist/
+**/build/
+**/.gradle/
+**/run/
+**/out/
+__pycache__/
+*.py[cod]
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# crash dumps and logs from local runs
+*.hprof
+*.log
+hs_err_pid*

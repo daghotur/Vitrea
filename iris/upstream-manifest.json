@@ -1,0 +1,2426 @@
+{
+  "source": "GTNewHorizons/Angelica",
+  "sha": "e46eb46343e89c6d331290ed3d0a56eebe264be6",
+  "files": [
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/client/rendering/TextureTracker.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/client/rendering/TextureTracker.java",
+      "sha256": "e3620c41b42f64f84d2725ec53ad3fb1b6d1f8f88ad9f457ac3a53fa9edb03c9"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/iris/BiomeCategoryCache.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/iris/BiomeCategoryCache.java",
+      "sha256": "cdcafbed0fd917fe227bfbcad403b2efb3374649e4acd7f5cba842756c0d2fad"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/iris/ModdedBiomeDetector.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/iris/ModdedBiomeDetector.java",
+      "sha256": "dcfce501022f6c48f6386b3027f97ed43714440d255bcdc14bfd180bbac9fc51"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/AutoClosableAbstractTexture.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/AutoClosableAbstractTexture.java",
+      "sha256": "bfa101611eae86fb6b8bd35960307e5fdb912afd31a636a2545b470c2bb59358"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/Camera.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/Camera.java",
+      "sha256": "72ca27971853bf37f765832c1b13d16642066c2826e171df496eb929ff0740d2"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/Constants.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/Constants.java",
+      "sha256": "c95b2e8f468c96ad889fafc3a926d5b1afb36cbf15bcb5fd1f17575c2770d8eb"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/GameModeUtil.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/GameModeUtil.java",
+      "sha256": "1df344eadee7778a2227681b3cf4aabfdca2c584424850519bb3c8930480ad45"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/InteractionHand.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/InteractionHand.java",
+      "sha256": "be526e39d29b6c96aa5f41b6bb3d925760bdf93bd5143d5b127cf522c9365a2e"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/NativeImage.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/NativeImage.java",
+      "sha256": "a93110919f4dbbed5222ab24392d1df09d78c287ef885fb44f65fcac44f746c0"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/toremove/MatrixStack.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/toremove/MatrixStack.java",
+      "sha256": "21ca4d81009dd523cb2d33bd97fc925d9a0e211ca49084aa5be4ea95e5591fae"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/event/RenderHandEvent.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/event/RenderHandEvent.java",
+      "sha256": "7de86b6d1262f1b23345321dbbf3730acb8a6cfdb42f262a5cf274a5463f6b2e"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/iris/ImmediateExtendedAttribs.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/iris/ImmediateExtendedAttribs.java",
+      "sha256": "276b33df97ea05d8e0d0395678c1c1e9d76d6a77bbef2bb87d6aec56b427b452"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/iris/IrisDisplayListState.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/iris/IrisDisplayListState.java",
+      "sha256": "4c856242a54266b3576eae343a269b496816cd39d67ca775e834815756a7bffb"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/iris/IrisGLSMBridge.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/iris/IrisGLSMBridge.java",
+      "sha256": "c443ca7284a6d78fe2b1fb312b9d648f97bcb15c766ea2d78a2ef0b11c7a51fb"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/iris/ShaderWarmup.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/iris/ShaderWarmup.java",
+      "sha256": "cba44e0c3e23ad2b1289bb36a1707196b306a7791376e9a1d13ead39b689152b"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/EntityRendererAccessor.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/EntityRendererAccessor.java",
+      "sha256": "ed73e18f92401a882aa294ec088401e09cf2c8304ed55a305356eaf98667fcfe"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/IPatchedTextureAtlasSprite.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/IPatchedTextureAtlasSprite.java",
+      "sha256": "e2f54afc63d20392360f8db4af05e0b0291cc32c8bd36f77bf78a638214752e5"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/ISpriteExt.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/ISpriteExt.java",
+      "sha256": "62b79602bbfdaaedb22ac956da6484528956a4786f96216237918e3b470ce8eb"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/ItemRendererAccessor.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/mixins/interfaces/ItemRendererAccessor.java",
+      "sha256": "c2864bd5db674b6fc6139b1943763eb1f03eefc18cf942f6fc259e37852ac07e"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/BlockMaterialAttribute.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/BlockMaterialAttribute.java",
+      "sha256": "338bba7fdf7c8db01533693887a051c6cdc543729c21bf2a9dacc2491703b5f4"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/RenderingState.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/RenderingState.java",
+      "sha256": "d50b83fb12b7825845fc36523866e0044cc99708b95e6c23b4043a5c0ab83648"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/StateAwareTessellator.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/StateAwareTessellator.java",
+      "sha256": "7bcd223d80b91a732c755ded073339da0afc775c8a6c5016d9660e76f8b64dfe"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/BlockRenderLayer.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/BlockRenderLayer.java",
+      "sha256": "3ba78b0c8134cd10e8eb2d6e3eae3ce2d087e079c96af31f8388e56790b989d0"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/SpriteExtension.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/SpriteExtension.java",
+      "sha256": "63700d5046eb2fc5e9e64d087f8b94b8c923c6a9bd2ff960c8c3c919f95e74c6"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/api/IrisShaderProvider.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/api/IrisShaderProvider.java",
+      "sha256": "ea26c07463a9204beed1aa660f71f6ee7a35e7b3ebd1f5eba154d5733b76f706"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/api/IrisShaderProviderHolder.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/api/IrisShaderProviderHolder.java",
+      "sha256": "fb755b3d685b100daca20703f79d9a99081cabd4fca34e89fe0bcb5dbb30cd84"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/BlockRenderContext.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/BlockRenderContext.java",
+      "sha256": "fdfd162fc65cb2946ca59c60cfe38b21d184455f89c237b66d1d739983c07884"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/CeleritasQuadView.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/CeleritasQuadView.java",
+      "sha256": "5e5ff6c5e7c13113c9bb03a64e65236971009415e80a9ca0a131b36480d63aa7"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/ContextAwareChunkVertexEncoder.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/ContextAwareChunkVertexEncoder.java",
+      "sha256": "e2e3b531052afbddd46ba29d57f59065744c72e1d86c3f12d9ce7308dc0b45d8"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/IrisExtendedChunkVertexEncoder.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/IrisExtendedChunkVertexEncoder.java",
+      "sha256": "6b81b6401e6ea40c17892c875a714fe4de22dd020570d28822f4e36365ba2df5"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/IrisExtendedChunkVertexType.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/celeritas/iris/IrisExtendedChunkVertexType.java",
+      "sha256": "0de6eaebc8230f3d3c000410970c9cb0018f39554186cd1462aad5066a4170c3"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/shadercompat/ShaderGlint.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/shadercompat/ShaderGlint.java",
+      "sha256": "5665286f44ef02f7db02082ba7df0cd7dfaeaa7c0e2d5ad096e388a2635785c0"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/utils/AngelicaJar.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/utils/AngelicaJar.java",
+      "sha256": "84a8692568713eaca4c9e81c04d7216d53354d23c1ab4ffccc2b96ccb98256d0"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/utils/SpritePadding.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/utils/SpritePadding.java",
+      "sha256": "76444c9277c1c4048a78e32fb8a7fa31487c09677758c6550d8aa8716f09e0e0"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/Util.java",
+      "upstream": "src/main/java/kroppeb/stareval/Util.java",
+      "sha256": "bd62f8f96dc6630762a61274f17a71b082c733819c6164aa02901343a1afef4b"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/AccessibleExpressionElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/AccessibleExpressionElement.java",
+      "sha256": "60130ab1e35bf574dd7d5d470494339be5c2a292e59c9fe8d0f6e6d5f7c8fb10"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/Element.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/Element.java",
+      "sha256": "a932019eac1410be1065d76cfaebf6669a57438a06cb4319be57f833874ed16a"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/ExpressionElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/ExpressionElement.java",
+      "sha256": "ffe656bc677b42602130a9f89263d6f8e183c59c4e0f0ff12aaf0df89863821e"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/PriorityOperatorElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/PriorityOperatorElement.java",
+      "sha256": "f8d0897b4b472467ef776fe50f1f5e6758d26f76d71099a20f0488a8d8bf2523"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/token/BinaryOperatorToken.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/token/BinaryOperatorToken.java",
+      "sha256": "a5938674b7fbab85ae783b9d84d59a4954208f3bda6a13976e51fa1a04c2cd80"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/token/IdToken.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/token/IdToken.java",
+      "sha256": "442c59253b1e49e0d2bc010edd7d56947c52d74dcb41a3afc68b2db7917abedf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/token/NumberToken.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/token/NumberToken.java",
+      "sha256": "84453c062f69b19ae9172a9a80f683a89745d5004e93f80bbbf3d6e768d02611"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/token/Token.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/token/Token.java",
+      "sha256": "41fb67342e28d57e0d4d6199cb0c21acef1cc24ff3700004428acdb04c74a4fe"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/token/UnaryOperatorToken.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/token/UnaryOperatorToken.java",
+      "sha256": "ac9e3b2713fb35d13bf59b9091846b6b6ff8c1a8dedfd21bf052f0677ae0bcd3"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/AccessExpressionElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/AccessExpressionElement.java",
+      "sha256": "26323cd2f5e2bcc83835ea0393515d4361648501ead5ec2bd30139e035856712"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/BinaryExpressionElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/BinaryExpressionElement.java",
+      "sha256": "e52c1780901e6a7fc9ba01fc2ed6942fbbdfbe26812970a03011ee7d8cbc30e9"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/FunctionCall.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/FunctionCall.java",
+      "sha256": "49f3af14917d1eef2d83d46fc68396ea3eea9b01c7035444d617aa092e339c4d"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/UnaryExpressionElement.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/UnaryExpressionElement.java",
+      "sha256": "41891643189d56b84e3d8ca4ddbbea044153ef14775acd123ab284b2918268c7"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/partial/PartialBinaryExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/partial/PartialBinaryExpression.java",
+      "sha256": "36fba379b34fd4fecaea19d1a199d48fdfb067d40832a63c634b4ab0f0660edf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/partial/PartialExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/partial/PartialExpression.java",
+      "sha256": "38d3aa53dac14940119906f3365e563cae26eddf840d778d404f5d8734d56c78"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/element/tree/partial/UnfinishedArgsExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/element/tree/partial/UnfinishedArgsExpression.java",
+      "sha256": "06721c41cc0c2221f7bba21f1c589e3e19db00eb7077a31cbe6fdec0532032d3"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/exception/MissingTokenException.java",
+      "upstream": "src/main/java/kroppeb/stareval/exception/MissingTokenException.java",
+      "sha256": "7be9ea5b824082040f28ff1c0e56a829727fc3f2803a781cd35063016a52600d"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/exception/ParseException.java",
+      "upstream": "src/main/java/kroppeb/stareval/exception/ParseException.java",
+      "sha256": "f575267c2e0b8cf8353904019554889e779c6e26cd36da11c3ff119a7c1a0caf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/exception/UnexpectedCharacterException.java",
+      "upstream": "src/main/java/kroppeb/stareval/exception/UnexpectedCharacterException.java",
+      "sha256": "f55e2e5456e37e1cc871729bb108adc59e723d73316a6f22a6cb87c119084faf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/exception/UnexpectedEndingException.java",
+      "upstream": "src/main/java/kroppeb/stareval/exception/UnexpectedEndingException.java",
+      "sha256": "c91eaaa42d174c13953d28e7c9a82d837e1c2923635b80045db43caeb18e3f05"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/exception/UnexpectedTokenException.java",
+      "upstream": "src/main/java/kroppeb/stareval/exception/UnexpectedTokenException.java",
+      "sha256": "17b23d75931277a0888f7e75e8bcbed0eea1f9b12b3bc06ecfc8013ae55534e4"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/expression/BasicVariableExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/expression/BasicVariableExpression.java",
+      "sha256": "b688954585a7d3596f1900a572c454837ad534ae6faf70289be2e3fa82a9de2c"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/expression/CallExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/expression/CallExpression.java",
+      "sha256": "1eae35ab9619f7a6d3ee383231b0e453c5558cf64fef994f57fb8b06e78665dc"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/expression/ConstantExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/expression/ConstantExpression.java",
+      "sha256": "c4a7dc7216d6ff5034fde0fe75ab09dc95bc51ab7da8194f30ab1efc530f10d7"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/expression/Expression.java",
+      "upstream": "src/main/java/kroppeb/stareval/expression/Expression.java",
+      "sha256": "f365bd5d6ff8bf6837ab3293fdaf4e94af807e3d0769565f35062ef046cc2c95"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/expression/VariableExpression.java",
+      "upstream": "src/main/java/kroppeb/stareval/expression/VariableExpression.java",
+      "sha256": "fded54d02b599653f2a4ea5b0df3b32a27271a21520b4e8a5ebceb8bce24d841"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/AbstractTypedFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/AbstractTypedFunction.java",
+      "sha256": "fbe200b224788536434c6431b1d28195ebb0c72851da863c8157e2052f63f3d5"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/B2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/B2BFunction.java",
+      "sha256": "1ce5a0337127316bd0433d5ba3835067c43047dd039e0146d1b9ef50eba55347"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/BB2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/BB2BFunction.java",
+      "sha256": "8fcd463be7798b129ec212794183ce299aa358148992b772c0a181a3fc202bbf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/BasicFunctionContext.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/BasicFunctionContext.java",
+      "sha256": "b74c61e1950b233737b8fb50dc9de70563e8760b507082771a8bac53816c12bd"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/F2FFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/F2FFunction.java",
+      "sha256": "79166f4a0988dc0ec293e6a356db5a545944ec074caaad4dfee778f3bc76d552"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/F2IFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/F2IFunction.java",
+      "sha256": "02001f364e2b084b00a2f4e1d4e9a2eac30dde43f41ff3fed0d220c6996040fb"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FF2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FF2BFunction.java",
+      "sha256": "7f770048cc86b6b4cea0427a913b99c89dc5087ca81d9ed082ca54839bffc199"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FF2FFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FF2FFunction.java",
+      "sha256": "50f69a917b4aa3bf268391202d840539e77898a103f19ac48ae85932a540c087"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FFF2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FFF2BFunction.java",
+      "sha256": "f922dd37bdee5636f704f6a7df96ded362e01a80389b21f65417a2156b44c835"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FFF2FFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FFF2FFunction.java",
+      "sha256": "852bb13d177269ee6b55d851f1df9b1d858d35604c7576105506e23ce04bc6ca"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FunctionContext.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FunctionContext.java",
+      "sha256": "e0bece5521b63dd0694aea42b9bf194b27f1f26b166b650b7a2f70cda1d82ab3"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FunctionResolver.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FunctionResolver.java",
+      "sha256": "7f8c1f3f2a88f2ccbab9c089ab10dc540346582649dc9d5b1a4c85b7f2598abf"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/FunctionReturn.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/FunctionReturn.java",
+      "sha256": "805c5b6e904bc492d415d2517a24adc83f4fc67d768c6f6fd268ba42bae32ac4"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/I2FFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/I2FFunction.java",
+      "sha256": "c8e15c6605a81a6c1c0881cb039a8dfcdede25068c53de0feb5e49a672d78346"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/I2IFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/I2IFunction.java",
+      "sha256": "90c407561bf96c010c81173dba018da4f691bfab9a83b2a08b7ca318773884aa"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/II2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/II2BFunction.java",
+      "sha256": "923865983f7a9617ca55b5a426f99454e39ec8144b7e4cd253c5687a7cef21ff"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/II2IFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/II2IFunction.java",
+      "sha256": "462ce2449c11434a39d59d69bb0ff0e943f7adb2768d3a434c2937bf47e06bb9"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/III2BFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/III2BFunction.java",
+      "sha256": "195704f4e76d48caec2efa48a7b60c004ba76000d34970b398fcdebd72ff78ae"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/III2IFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/III2IFunction.java",
+      "sha256": "ff3c753e30e7712fed22571bef8a86e571f7068846f5b8b9e2ded0a091975b7f"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/Type.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/Type.java",
+      "sha256": "dadeff19e503c00cdf53fa362523bbd76e0279cbd8e620eff9abace830d38306"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/TypedFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/TypedFunction.java",
+      "sha256": "fc8f5cee36bd9c310ef857d8572c1b9750feec74eba53812511c6bbef5ebda02"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/V2FFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/V2FFunction.java",
+      "sha256": "30f0974dd8111ec96fce68dc43e981a24ee4e39296ce8b41dec89c364cd67abb"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/function/V2IFunction.java",
+      "upstream": "src/main/java/kroppeb/stareval/function/V2IFunction.java",
+      "sha256": "e3a62f0055afc5689c4c98c131213e7e2dd9081abd92d25dd6804585183e648b"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/BinaryOp.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/BinaryOp.java",
+      "sha256": "1f83d7f1c5ff9516542f68603dfcf7142ea8953640793d898f7e9809ef4f3392"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/OpResolver.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/OpResolver.java",
+      "sha256": "16ec61838ad1dff1ac948ccf1a9fa5ce68fb31d782389a62f7fa31503e98ab08"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/Parser.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/Parser.java",
+      "sha256": "53bd15a26ae291cc05ec673405606b1c9efeefc97caf56f2294a0dc603a3b3ce"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/ParserOptions.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/ParserOptions.java",
+      "sha256": "1aa4682f7589834321b81caa2bd721b3e961528c20badd78340ac328eef509a6"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/StringReader.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/StringReader.java",
+      "sha256": "75aeed86537c43e2b9f468f503b7672b4f961b82dc83b5fc8d6c26e8de9a2fec"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/Tokenizer.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/Tokenizer.java",
+      "sha256": "6f745c57408ec55884059bd30a84471c72b9f8d1b80ccb43bc50ef07d9f5d87f"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/parser/UnaryOp.java",
+      "upstream": "src/main/java/kroppeb/stareval/parser/UnaryOp.java",
+      "sha256": "e6dd8ad2a683cd4e02773899687ce48abc0c280596a98fdab3cc71ab41aaa8bb"
+    },
+    {
+      "path": "src/main/java/kroppeb/stareval/resolver/ExpressionResolver.java",
+      "upstream": "src/main/java/kroppeb/stareval/resolver/ExpressionResolver.java",
+      "sha256": "2811f684a38773d2abd7c94635823b84d58f718feb5944552fff3106ab2344bb"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/Iris.java",
+      "upstream": "src/main/java/net/coderbot/iris/Iris.java",
+      "sha256": "8ac381b47880d11be8c4cad392e0d13dda2be19cb303ea5106c043b1bff80413"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/IrisLogging.java",
+      "upstream": "src/main/java/net/coderbot/iris/IrisLogging.java",
+      "sha256": "eac27b9604d6eab42e9362a7e9d014a9f8dd22477f0b5c7c4722c3567f96e00f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/JomlConversions.java",
+      "upstream": "src/main/java/net/coderbot/iris/JomlConversions.java",
+      "sha256": "cee73f43d4b620a0c83b71562a7b4ae1af24422877e862d0ea2386a9909edad0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/LaunchWarn.java",
+      "upstream": "src/main/java/net/coderbot/iris/LaunchWarn.java",
+      "sha256": "a1598409c944b76dce8d052cb6b39b4636566304da6fb59b8b92be9350066287"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/apiimpl/IrisApiV0ConfigImpl.java",
+      "upstream": "src/main/java/net/coderbot/iris/apiimpl/IrisApiV0ConfigImpl.java",
+      "sha256": "ff505bdac2a8e1695caffc3fad2b26d2afb9de65ce295fc9400dbe8ff00ad67f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/apiimpl/IrisApiV0Impl.java",
+      "upstream": "src/main/java/net/coderbot/iris/apiimpl/IrisApiV0Impl.java",
+      "sha256": "64763bc525a9aa96637fd2a0f2f48ebf772087ba143d475a20d6d601c905390b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/block_rendering/BlockMaterialMapping.java",
+      "upstream": "src/main/java/net/coderbot/iris/block_rendering/BlockMaterialMapping.java",
+      "sha256": "5ac58f46b736941c2f52789bfb61b92f4808f8ea3cf6239bd7e1da70fbdb23cf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/block_rendering/BlockRenderingSettings.java",
+      "upstream": "src/main/java/net/coderbot/iris/block_rendering/BlockRenderingSettings.java",
+      "sha256": "a9d80f467abb524882f308241d58c5b51fca719608dbc865e5b24a8ba55e7603"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/block_rendering/NbtConditionalIdMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/block_rendering/NbtConditionalIdMap.java",
+      "sha256": "900755082dfae5e559306d50927e26a46eaeecb0632b76771d7e390c5808d077"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/celeritas/CeleritasTerrainPipeline.java",
+      "upstream": "src/main/java/net/coderbot/iris/celeritas/CeleritasTerrainPipeline.java",
+      "sha256": "4fa918fc827cd099f86f2b657726fcedf82472ec241bcf519d5d6f96b7e2fba3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasChunkProgramOverrides.java",
+      "upstream": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasChunkProgramOverrides.java",
+      "sha256": "50b4179b5c931ee58fa7f0c4d7bf52844a5994ce40116c325670bb83a12d208f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasChunkShaderInterface.java",
+      "upstream": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasChunkShaderInterface.java",
+      "sha256": "6fb314d24f5678c99b8836172ebf076b08d03614609c93e1d5d6bc82b05a6c85"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasShaderProvider.java",
+      "upstream": "src/main/java/net/coderbot/iris/celeritas/IrisCeleritasShaderProvider.java",
+      "sha256": "5591e0846c0f77d453c50249449006bb973a1030de448381d9fd55a9042ad39b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/celeritas/IrisTerrainPass.java",
+      "upstream": "src/main/java/net/coderbot/iris/celeritas/IrisTerrainPass.java",
+      "sha256": "f73c7339183fd9b89c9e0cc071a25965323304ffd70d032dce0f7a7ab8cf5cb5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/DHCompat.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/DHCompat.java",
+      "sha256": "96ba808e578df446d95f0f08e44112a626dd79151f4013b8a64f9cb68ce03971"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/DHCompatInternal.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/DHCompatInternal.java",
+      "sha256": "c9cb6efd50b691bcc267e6add83095d39db7e57cd0034ca963ea1a4d210b754a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/DhFrameBufferWrapper.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/DhFrameBufferWrapper.java",
+      "sha256": "32d5ca50c00d0bb4453a8435625cdafe569f239f28af973b993a43a3f5d08da3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/IrisGenericRenderProgram.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/IrisGenericRenderProgram.java",
+      "sha256": "12ba964d93df3477d3b7825da89cad2966b924cb080ffad8f082a861edf11acd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/IrisLodRenderProgram.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/IrisLodRenderProgram.java",
+      "sha256": "43a776d64e1ca492bd52b18fefc7930885838b83a0d1aeca2b8eb82df015f74c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/compat/dh/LodRendererEvents.java",
+      "upstream": "src/main/java/net/coderbot/iris/compat/dh/LodRendererEvents.java",
+      "sha256": "c5e66ab5d37dec3fe3f91d7055afa72420251cf87367d7eefd59bc678326cf6d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/config/IrisConfig.java",
+      "upstream": "src/main/java/net/coderbot/iris/config/IrisConfig.java",
+      "sha256": "acf59669936c0fd981c7325ff4a6c348fd48ec540f6f977edfa6982c2807083d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/fantastic/ParticleRenderingPhase.java",
+      "upstream": "src/main/java/net/coderbot/iris/fantastic/ParticleRenderingPhase.java",
+      "sha256": "d8e0c109632468f34c86e9e7c4c8a093ff7d313e26ea4510149c7189e319d412"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/fantastic/PhasedParticleEngine.java",
+      "upstream": "src/main/java/net/coderbot/iris/fantastic/PhasedParticleEngine.java",
+      "sha256": "3a0c63004e193401b85d35fa4a3d5f4836deebcb69120827cb8d9281cc19861f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/features/FeatureFlags.java",
+      "upstream": "src/main/java/net/coderbot/iris/features/FeatureFlags.java",
+      "sha256": "559d9695c545d15073d6497300a6d576c4ee838198b109fa65d1ecde59a1bcb9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/InputAvailability.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/InputAvailability.java",
+      "sha256": "51a7a537500a3ff061bae1204e9290750500e9aa331e80a2bc1b24a1cfd0c172"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/ProgramTable.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/ProgramTable.java",
+      "sha256": "4c9e341ee32cd7c1d593086e5f1e39259260805301a6278e097987d38f9776da"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/RenderCondition.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/RenderCondition.java",
+      "sha256": "8308530aae63be0530cd1dbede4c3bc35f21870a17fffe68a086ca6fe3e54541"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/SpecialCondition.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/SpecialCondition.java",
+      "sha256": "3812f9805f0b3f50d4c3efab6c208592d668723b5a6660201636e4f0a6ffe547"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/TranslucentBlendMatcher.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/matching/TranslucentBlendMatcher.java",
+      "sha256": "08357c12f59aea3cb6cc6820eda5ce32a0c716c8d793993be186fad5be239e07"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/state/RenderTargetStateListener.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/state/RenderTargetStateListener.java",
+      "sha256": "e2c92db3dc693af1da39eeea02b2aea890e26c50f0d4e96ae1c3001077d45245"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gbuffer_overrides/state/StateTracker.java",
+      "upstream": "src/main/java/net/coderbot/iris/gbuffer_overrides/state/StateTracker.java",
+      "sha256": "68842058881ae1d658847530bb1b01112e378cfc8c4ce3ef41534786cc94d7ce"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/GlResource.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/GlResource.java",
+      "sha256": "19122fad412f4e126d4fdba5457acbb5cc6fa3ca3d9e8e86154c5a4a951140e1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/AlphaTest.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/AlphaTest.java",
+      "sha256": "5f382114db6a68651783185f82e935a25010fb304b02a723c9d254fd76ee6764"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/AlphaTestOverride.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/AlphaTestOverride.java",
+      "sha256": "4820250a60254d67876e22153bad61f4b035276c6c2bd07f9b943f36ea13813f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/AlphaTestStorage.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/AlphaTestStorage.java",
+      "sha256": "dd3964e0820e010efd227eb354744792a14c1e0a378538ac9fe43f66328f7d80"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/BlendModeFunction.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/BlendModeFunction.java",
+      "sha256": "11778d8712cabb2a792be988107dd6765a08ebd25fdffdd95dc29f7863922648"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/BlendModeOverride.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/BlendModeOverride.java",
+      "sha256": "c237573ff072cb95b453af97bbc861cc86bb96ee49846d1f6529a0370e12915f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/BlendModeStorage.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/BlendModeStorage.java",
+      "sha256": "2cdbf40f6976db7995ca6d5fb4b1592e19724d59fb69f52c91bd15124604f7ab"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/BufferBlendInformation.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/BufferBlendInformation.java",
+      "sha256": "ae6b1b35d782343c7259da04eacebd227c3c4614fb5bd0f77c770034bbac9a06"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/BufferBlendOverride.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/BufferBlendOverride.java",
+      "sha256": "24e920e5c04524bd173dad8ebbc17791ad129ccdc2b06270419a7ca51ab4d8e3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/ColorMask.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/ColorMask.java",
+      "sha256": "18a0991c20f125426fac048f588bfd40418b16cf068d54c4f5323a48b4ce961e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/blending/DepthColorStorage.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/blending/DepthColorStorage.java",
+      "sha256": "7d4fee647d2a0656cc7cf8126cb39c3bfc2214ee72bb8a2a59172e5cfbbc3979"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageBuffer.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageBuffer.java",
+      "sha256": "5352d6d1b05a9f1c89af4d5457aab619172bc4615b8a16d95dbdc59b123a2b7d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageBufferHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageBufferHolder.java",
+      "sha256": "1c99ff2539f201f5accc9b14568526340ca3d7d7876de6f3da86f39a7188c737"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageInfo.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/buffer/ShaderStorageInfo.java",
+      "sha256": "d98ea5e4e80d5e77e0c1e575b882fb0db1e332ad3e8a1490d22db1fee6de50e6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/framebuffer/GlFramebuffer.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/framebuffer/GlFramebuffer.java",
+      "sha256": "9502f4dd40d8965d025fcdd19fb80c45375a16b142ccdc28890d20ae0cfd5be4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/framebuffer/ParityFramebuffer.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/framebuffer/ParityFramebuffer.java",
+      "sha256": "5d3d12eae51c094705bc242160fdeb2afb8d2790cdbf6edd0e9750650c808b8f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/framebuffer/ViewportData.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/framebuffer/ViewportData.java",
+      "sha256": "31ebac07daeb5885b46b08fd12b5aa86703e82bf96bf86d1301c5c246d4b826d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/image/GlImage.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/image/GlImage.java",
+      "sha256": "5ed016e26e8406283dbee939279d874fa0351189bad74fccfd47f90bc3f0926b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/image/ImageBinding.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/image/ImageBinding.java",
+      "sha256": "69950354ec671fab0f9955b6212d9773b1f51c494284141fab23d3be867753d2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/image/ImageHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/image/ImageHolder.java",
+      "sha256": "83717aaeb00a24992a6bb6bbed094207a003eb99b2ccb14e67569ed321cc4599"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/image/ImageInformation.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/image/ImageInformation.java",
+      "sha256": "cb9df37592fd77c7d66ecb97e7b4bf1a8864fe1a27cf3ba1f3bf5f313e9f2ba6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/image/ImageLimits.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/image/ImageLimits.java",
+      "sha256": "0cb9d8127e58529eee1f564a817bf75e52b8db30454eb84ff39e9bac67b214fe"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/ComputeProgram.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/ComputeProgram.java",
+      "sha256": "b7a601562838be110c4fe22ed4414f928588eabd8768288646c6a189ec96c560"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/GlUniform1iCall.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/GlUniform1iCall.java",
+      "sha256": "6249c05c2cf49140c1ee12ce419a5e141669545cb312bc8838db79bb64931964"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/Program.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/Program.java",
+      "sha256": "838195d84041e6c108c3a72a3cafd075395ae70dc5db10c0f4249af44b1b58dc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/ProgramBuilder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/ProgramBuilder.java",
+      "sha256": "2027834d9a86677fa15743dc82261b2f1f158c8826debccd9b4d5343731617ff"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/ProgramImages.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/ProgramImages.java",
+      "sha256": "7d76057406771ba619e050b1345c627da1c6383118873c8477f0665239459c18"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/ProgramSamplers.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/ProgramSamplers.java",
+      "sha256": "da88e68ba0a66c55b284ce515b0be2a636ffa0f247fa97815c4ea7ee62806086"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/ProgramUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/ProgramUniforms.java",
+      "sha256": "38b5d48682cd5d6303479aa691ccd2a9d7d1bb3cc57a7f93a77fc5c2058bee7e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/program/RetainedPrograms.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/program/RetainedPrograms.java",
+      "sha256": "84ee33a2c0b3ab0119c3fb958d0112e86058c837ffa36ec92d1a7d958f9c509a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/sampler/GlSampler.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/sampler/GlSampler.java",
+      "sha256": "9fea3d1d9adecfb8b5b24abc4ca02c7e60d9d753712dfdb7304e031fff179f85"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/sampler/SamplerBinding.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/sampler/SamplerBinding.java",
+      "sha256": "3fb7b65652d99a5d357dca51c1947f1194c10fb16072baeb85d1f8b038bca5e7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/sampler/SamplerHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/sampler/SamplerHolder.java",
+      "sha256": "4d87837f8ad5ef30c3135eb2f807976e09938611e3737c98486410621ada0167"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/sampler/SamplerLimits.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/sampler/SamplerLimits.java",
+      "sha256": "eee8fb2c6c99104dd1697f2686cf8210a16d2d41f07678f9343c516b6d73df6c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/shader/GlShader.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/shader/GlShader.java",
+      "sha256": "bb9a5ea48632237c2d2cc459a7fa1aac32b674c0c0b3fbc10fd95e5757a40139"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/shader/ProgramCreator.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/shader/ProgramCreator.java",
+      "sha256": "41ac692e896ed2f7315b4035680fce1702bb4eb2929fd9d1cdcbb662fcd9c5ea"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/shader/StandardMacros.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/shader/StandardMacros.java",
+      "sha256": "f7bc130135473778c40871f7938ea466d7e610bfacadfe75391ab387f5c34343"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/state/FogMode.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/state/FogMode.java",
+      "sha256": "e28e7fe2301b1401af388543b917ef9ea4e43d9d106a00e9d31a44a7baeaffc8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/state/MultiListenerNotifier.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/state/MultiListenerNotifier.java",
+      "sha256": "4b7b9eb8975bb6070cbdc41360c78d069c2a1642119b967af9f4f841c44c4dc7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/state/StateUpdateNotifiers.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/state/StateUpdateNotifiers.java",
+      "sha256": "1270205eb5044f5faaa79421c92337de93423b5904a36d8e1ea145893935ab30"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/state/ValueUpdateNotifier.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/state/ValueUpdateNotifier.java",
+      "sha256": "973a2cec8996837569e58f8f4e9cc27730f23d80c8737becfab7a7bcef93adeb"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/DepthCopyStrategy.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/DepthCopyStrategy.java",
+      "sha256": "9c47b39d2200cdea53d6079e6f7935eb843db0b74ec18ef3305b907c3b29ba82"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/GlTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/GlTexture.java",
+      "sha256": "58159c590c4af0dbfac36b07e89f865a1f035d668ddeae489d2999cbcfa039e0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/TextureAccess.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/TextureAccess.java",
+      "sha256": "9f22e18877e84e6dfa5f2a45e5ed078991b942f02a02725fba63f1ad1c48c319"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/TextureDefinition.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/TextureDefinition.java",
+      "sha256": "35d1db6579633be8d0463d4366ffdf3d7331dcb29a0b3324654daeabdcc535aa"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/TextureScaleOverride.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/TextureScaleOverride.java",
+      "sha256": "e0f9a4ca518051a923a98a5def4a2f60ea773d1d536e8e8f0bc8ec7d0df6e735"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/TextureUploadHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/TextureUploadHelper.java",
+      "sha256": "411376864c51d4b65096a75716968f910e9352d1e33029694846d55ca116c146"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/texture/TextureWrapper.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/texture/TextureWrapper.java",
+      "sha256": "e2990e183701328b779d522f0f4f94c5e193a6987d88e9aa3b2cbd0f850e22d0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/BooleanUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/BooleanUniform.java",
+      "sha256": "7988da908a9111f77c02743e1d4b45b919e580e0b0b435012dd9203e1153fc8d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/DynamicLocationalUniformHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/DynamicLocationalUniformHolder.java",
+      "sha256": "afec451e036cb1d836f812ff73b41f84d3576304837d9377f757a9d86c4ae39e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/DynamicUniformHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/DynamicUniformHolder.java",
+      "sha256": "ee0350bb7193736b4eec7d54c3e421f30d7b92f0cf806d6f092fb9ad926901a0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/FloatSupplier.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/FloatSupplier.java",
+      "sha256": "c530797bdd47868829818b31af6bdc9e8e6db3e511c98abc69a9204200624f33"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/FloatUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/FloatUniform.java",
+      "sha256": "88517ee8221f3d8b61da36da7b72ee72db77a7a0f026eabc5863cb90c2dc1edc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/IntUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/IntUniform.java",
+      "sha256": "be2e30da2bc8eda5ba41d978797b1031fe207a191e78c2326306122af49a926f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/LocationalUniformHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/LocationalUniformHolder.java",
+      "sha256": "fd51be702997f03eb5de4433b5cccbe80a656f0c1ecea5de63df9fff8ddc6a9d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/ManifestCollectingHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/ManifestCollectingHolder.java",
+      "sha256": "ff22a2ca751c9f4bef9816618974c1ad4a5019ac24635a6c7963a1520711c7a5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/MatrixFromFloatArrayUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/MatrixFromFloatArrayUniform.java",
+      "sha256": "84c5a2ee8aa9f37fb138029e3d8edf72c2b4921bf3a9846d647811442b724cc7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/MatrixUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/MatrixUniform.java",
+      "sha256": "61559ab73f35c2f23b228d3b66119dfdbb8f5fec0c276748d544904c3eda0480"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Uniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Uniform.java",
+      "sha256": "892c371baa034bf6f130b38bb6d8b957b3525b4057390edfcfca430a6841b479"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/UniformHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/UniformHolder.java",
+      "sha256": "3a6f09d377ffd6e16e801f6f0a180c57b2bfe970083619ca33124568647123b4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/UniformManifest.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/UniformManifest.java",
+      "sha256": "c78d157df71c26264d6087a7d59af0ad27038977b6ccfc4b076e1207948077c7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/UniformUpdateFrequency.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/UniformUpdateFrequency.java",
+      "sha256": "a9d32cedad24668a86b67bdc18c4312e8282125690d5ca9eb982bd59c533945a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/VanillaVector3Uniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/VanillaVector3Uniform.java",
+      "sha256": "879d2c8ece748c7bbe9da56636411cf6e655f84bbc0ce34ce8a9b329b2dbc9b2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector2IntegerJomlUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector2IntegerJomlUniform.java",
+      "sha256": "e856efa3f96b9c1f5ff7086c9acccc0a082fc9229503cc5a2230e8ba69b31cdc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector2Uniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector2Uniform.java",
+      "sha256": "fd57efac5161a96f5c276ec888a65a8ca334f55aa404b0ea6f8f37b05dcabd84"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector3IntegerJomlUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector3IntegerJomlUniform.java",
+      "sha256": "8e7aa017c12a9d868bcd55053d5bd67087f936f2605876e720d5eb7e301a4125"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector3Uniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector3Uniform.java",
+      "sha256": "5f49d07ef9f4b3c173b0fea4d16061f8b56218c2feae078725c21c2aab5806b8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector4ArrayUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector4ArrayUniform.java",
+      "sha256": "1dc427b98055db36c7dcfe158b5c769b6c887850c4bd7b5b04c6972eebb67e7d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector4IntegerJomlUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector4IntegerJomlUniform.java",
+      "sha256": "a4de0762e0c454421d2ada071d04476fd4e742240ff87d6c88cc6e6b8766124d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gl/uniform/Vector4Uniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/gl/uniform/Vector4Uniform.java",
+      "sha256": "30b3e3069f44aa8e77fef1c5980903690cae5d657e3e7ef4ab2220c6e0554230"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/FileDialogUtil.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/FileDialogUtil.java",
+      "sha256": "ca85a0dc9c62f9b48e1790fb5b636f0d97322caa9f79576aa4fcca0b8f4c2df2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/GuiUtil.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/GuiUtil.java",
+      "sha256": "f938becdab34040cfe8c2460dfe25bb5df9add5d9e4ed98a2b2f68e088546cfa"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/NavigationController.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/NavigationController.java",
+      "sha256": "ed55d7d8c5d0d8e359fb4458677bbacd6eefc935560bd5bd24a2413e52feb9ed"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/IrisElementRow.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/IrisElementRow.java",
+      "sha256": "a1f8b33528f53e9980328fb05b576705f775ec25db933c72d17315775f3ae84b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/IrisGuiSlot.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/IrisGuiSlot.java",
+      "sha256": "9c0e4bd069c9b758e8b19a2209e1612c727646cb472630e692841e4b6602fed8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/ShaderPackOptionList.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/ShaderPackOptionList.java",
+      "sha256": "60701947cd76f3f928316cafb8256fd9a04b7465b588f30efaab5a3b943a1402"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/ShaderPackSelectionList.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/ShaderPackSelectionList.java",
+      "sha256": "3751e202c133808d588fd1312d80ed321de078309c9d9a063f8ba1ba802b0a9b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/screen/ElementWidgetScreenData.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/screen/ElementWidgetScreenData.java",
+      "sha256": "0f10fe0ad69c1bbbf7e788630af1115a54c52d7c3eaba16c64254e260b99f9fd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/BaseEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/BaseEntry.java",
+      "sha256": "08552f7deb17371f9f48e97025ddc8bb01149c593287131972e63f91d135cec6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/ElementRowEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/ElementRowEntry.java",
+      "sha256": "8373737f27077b0e26fff1e6328659884601c1d833e47d956e02116fcaaa79e4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/HeaderEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderoptions/HeaderEntry.java",
+      "sha256": "d577943f36142da9ccee38d24f78e0eed43b5fa19eb095b1cfc4f7e1359da7f6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderselection/BaseEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderselection/BaseEntry.java",
+      "sha256": "d648014d08345ce030b3312430bb9a34ab47f64a81bd2eb303180ee4b8cf700e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderselection/DownloadEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderselection/DownloadEntry.java",
+      "sha256": "df445372102b9de32db54fb9d9e6728a8b1ee51aaace9457beb6abe49675b1e4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderselection/LabelEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderselection/LabelEntry.java",
+      "sha256": "5d0444acf0627d1e7f41919b225fa9b99362d15bc2dc2bed447d974212623ce3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderselection/ShaderPackEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderselection/ShaderPackEntry.java",
+      "sha256": "b4584fea82f20c1e8a5c26658fe1f1e436ededcac54e67745506ebda16edbe4a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/shaderselection/TopButtonRowEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/shaderselection/TopButtonRowEntry.java",
+      "sha256": "9dc5e478ae73466a993910370d149c22fcbf76abf1062950aea5a651d7c8f8f3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/AbstractElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/AbstractElementWidget.java",
+      "sha256": "fd67b8552301abf5d18620927d04269b69b6229ccb30dd2b0a005f6ef50663cf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/BaseOptionElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/BaseOptionElementWidget.java",
+      "sha256": "6470aade5cec7fd4eb9e2342b054bfc9cb6e3494ca4a03589afa65bb9136c0a6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/BooleanElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/BooleanElementWidget.java",
+      "sha256": "86f6a1d86fd1a708907d770d50201f4fcd9c8600f3d57fb462010925b02f46e0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/CommentedElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/CommentedElementWidget.java",
+      "sha256": "0d50523d1cbadd0fbcff29dcc5aa40cc16d08d30d8fc3f1ada2e3ba546e28ff2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/IrisButton.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/IrisButton.java",
+      "sha256": "3cd616f435903e684384e80ed66d72d35b2d1b105fef9d39f0e83d9545598f9b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/IrisImageButton.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/IrisImageButton.java",
+      "sha256": "0700c7202ecddcf93f2addc9c2b910c5842deb36b07bb55a12ecb2ab8f22ea14"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/LinkElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/LinkElementWidget.java",
+      "sha256": "71adcf5506b1b3cbaca0fc376dce134d35200e08a93cd36efff5f7b0e242b1e4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/OnPress.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/OnPress.java",
+      "sha256": "f572040c96205ada3a14bfc51b76470bb54c8548711cc58c47de54c42599b413"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/OptionMenuConstructor.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/OptionMenuConstructor.java",
+      "sha256": "e0a7d2445d57d4a341ebca7f200dfd8ef238624789b8741a3b03c9d8df33508f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/ProfileElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/ProfileElementWidget.java",
+      "sha256": "00409d1e23b8b14f1a80201a0003b11846eab220c3e8156ec104ead9573660df"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/SliderElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/SliderElementWidget.java",
+      "sha256": "d725c9d360cbd22f077a39aa50b8ff8acb40dc2e6964432c79516c2ea4ea7976"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/element/widget/StringElementWidget.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/element/widget/StringElementWidget.java",
+      "sha256": "53c5f44c015bcb455f4201cd2878479a9fd38a5b9968113a25425767f642a8b2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/option/IrisVideoSettings.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/option/IrisVideoSettings.java",
+      "sha256": "2f282e8a2515353545f2490deef95f4209ed03d6e9e1c5eee4df0a3ad446546b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/screen/HudHideable.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/screen/HudHideable.java",
+      "sha256": "3e0da9bf8cc6358139a90793eb30e9e14cd255cb80fc28db7c634ab3921b955c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/gui/screen/ShaderPackScreen.java",
+      "upstream": "src/main/java/net/coderbot/iris/gui/screen/ShaderPackScreen.java",
+      "sha256": "9ea8dc7a74e336991a8b086b7361fc440f40868d1a72a8871779e84065099368"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/helpers/Tri.java",
+      "upstream": "src/main/java/net/coderbot/iris/helpers/Tri.java",
+      "sha256": "0c708ec60a54a6f7b7208102d36241bc1c5c894731b19e5793e80e5b9dc68e3e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/layer/GbufferPrograms.java",
+      "upstream": "src/main/java/net/coderbot/iris/layer/GbufferPrograms.java",
+      "sha256": "c5f41b048c963f904359e1c4fd51c32fde72f33006fb3ccc9d72445b44c188c9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/layer/PassOverride.java",
+      "upstream": "src/main/java/net/coderbot/iris/layer/PassOverride.java",
+      "sha256": "50f7f26a2a56725d59407c4220f734ad9fe0cc3519d71942bcba0fa0c12d555f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/BiomeCategories.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/BiomeCategories.java",
+      "sha256": "95559e2a22f21bf0aeca912c3593e4c5e45a673266c2e74930d725de279bef40"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/BooleanVectorizedFunction.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/BooleanVectorizedFunction.java",
+      "sha256": "d688beb25d22aaa907ebc43aa6969c3a42147411c7dad225cd74f63c9f742761"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/IrisFunctions.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/IrisFunctions.java",
+      "sha256": "67b2e8453496f90203447e9bd83104ec2b3f2dc031d86ebe88de97df93f5cb89"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/IrisOptions.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/IrisOptions.java",
+      "sha256": "31801fa8239d5ef1a87dbae86b329058ff9621d4176a07da9bde1d368bd6fb7c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/MatrixType.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/MatrixType.java",
+      "sha256": "0ccb10902b7d28f7bd89d9f796a5f34e7307c9c023ee65b84a460fd1d080400f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/SmoothFloat.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/SmoothFloat.java",
+      "sha256": "373be694c4c3d36e054b9ffeaf9d58bc5de6b4b163d2c21ecd704104538b92ac"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/VectorConstructor.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/VectorConstructor.java",
+      "sha256": "9cde937147ebc65b2674492b9ded07902accbca0717b9f110e7ae201793b232f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/VectorType.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/VectorType.java",
+      "sha256": "e15859e3c0749464bc122adc78590e83869382c74707fb90b809557d0a0dcf84"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/parsing/VectorizedFunction.java",
+      "upstream": "src/main/java/net/coderbot/iris/parsing/VectorizedFunction.java",
+      "sha256": "a6795c2d97ca9b8a6039059be2bdb1546ba340d4dd4d8ba59a6a6d7f4b92f957"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/ClearPass.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/ClearPass.java",
+      "sha256": "f124c4709d6a27b84007df9b8e2ae4a8b1612eecfe857008d5f3aca2fd82f77d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/ClearPassCreator.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/ClearPassCreator.java",
+      "sha256": "5f5da7762918e3e89218a15ce9010b47162e2dc4302dc06c276b7d1db6b96b0f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/ClearPassInformation.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/ClearPassInformation.java",
+      "sha256": "b855a1feb0d181314e705af97581d9942dbe43e3b0845ef9625cf0dd91453e30"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/CustomTextureManager.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/CustomTextureManager.java",
+      "sha256": "3487e100699b65b0e5297954c2c50977940e09a6f8c18270f4c26a0882a3d228"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/DeferredWorldRenderingPipeline.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/DeferredWorldRenderingPipeline.java",
+      "sha256": "898588e4f335e337f54d80a9fbc514e9253756ffaea9f5ab218b38be27dd6715"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/FixedFunctionWorldRenderingPipeline.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/FixedFunctionWorldRenderingPipeline.java",
+      "sha256": "5d5ffce2f557f3070d9ddf7e22405a1b93d9c06a40d89a2a2f1f1ef4d80f59ac"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/HandRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/HandRenderer.java",
+      "sha256": "dc289ef056b729b5c488ba26d0ceb6c0b14b666be68ebf690b4168592ea6965d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/HorizonRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/HorizonRenderer.java",
+      "sha256": "e82b402d3a89173706d9460dc897bff55004ce2d7c3a02d63ae3eb9346538dca"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/PatchedShaderPrinter.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/PatchedShaderPrinter.java",
+      "sha256": "d5b26eb6d01838fd7ae086b1fe9369164dbcbb093883968ed3a373047717ca76"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/PipelineManager.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/PipelineManager.java",
+      "sha256": "d5db390a6291e7db138bba478dab758438fead141529f56f7200881406f296f9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/ShadowRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/ShadowRenderer.java",
+      "sha256": "1473dcff8a5ea6d855be121553fc1ea1878ce9edc5e6d3e1a67ceb08281783db"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/VertexWriteReplays.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/VertexWriteReplays.java",
+      "sha256": "5b27e2b63c27e096fd28acbd445ecf226ea5ed3e7b59b0af6dbebde824f2dab6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/WorldRenderingPhase.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/WorldRenderingPhase.java",
+      "sha256": "db8e58123e8e8adef8fb25a93e5bb1fdfea07ffd130aa9f433f14dede39dafd6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/WorldRenderingPipeline.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/WorldRenderingPipeline.java",
+      "sha256": "145f812c655272ba054c8153dee3574533a50a2e572a4bd4cf7265600c9af5c3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/AttributeTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/AttributeTransformer.java",
+      "sha256": "bfc8f8979d396747da458f1665298a33bb940076fdebab0df97ee1892e34214d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/CeleritasTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/CeleritasTransformer.java",
+      "sha256": "43f9403850583f5d51dca76e5ab499ee9ef3f46a1cb09a61d4dff99a5b357397"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/CommonTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/CommonTransformer.java",
+      "sha256": "eea53e6c39a41509e7be89178f4220faa0ddd12b6270c899204d1ea68d05b594"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/CompatibilityTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/CompatibilityTransformer.java",
+      "sha256": "219988493306631b786d1baa95b1413a2f33bb6fa1ade0fb546044a6c74a1eb0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/CompositeDepthTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/CompositeDepthTransformer.java",
+      "sha256": "e363a897a0ed0e601950165eaa3cf83137000ce4847100c5282b72bb1768ae88"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/ComputeTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/ComputeTransformer.java",
+      "sha256": "279142577f241d598380173536990b3652b2d18616ced6ec44ffa86e60f92126"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/CoreTransformHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/CoreTransformHelper.java",
+      "sha256": "456fa54c1b8bf31ebea251e73bea675baa2db05df8a7152acdcdae5804346c47"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/DHGenericTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/DHGenericTransformer.java",
+      "sha256": "b6ac0c03ef1ebafc949b7053d8af6798b1941f3908adbc9bc983e6ef6d6ef149"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/DHTerrainTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/DHTerrainTransformer.java",
+      "sha256": "29efcfb2ed3443a3b46cbdce789383d87f523a3870bc1abb0bc64e82fe2d6011"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/EntityPatcher.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/EntityPatcher.java",
+      "sha256": "3166117232e328d8b5b50e0ada0997db3830528c90a635cdb727cfa31c33221e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/GlintScrollInjector.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/GlintScrollInjector.java",
+      "sha256": "7777fb68c644cb064e49c7d8517681b1e203004e4f9425306f2f716203dec301"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/GlslAstHelpers.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/GlslAstHelpers.java",
+      "sha256": "3b9bee5001363373ef8c83e30ec8fc03b62696c872f3725d6c279285b9029352"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/LocalZeroInitTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/LocalZeroInitTransformer.java",
+      "sha256": "3d4e040ff72ec755351b6a0e65f18f1910aae9359e5ac22c6d374e60ef654abf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/Patch.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/Patch.java",
+      "sha256": "d30562ede2099ab9afaaf664a2f8a049df4f8855dd678a8e4008263a9c0e0fdf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/PatchShaderType.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/PatchShaderType.java",
+      "sha256": "efd6cbc3c70925bf94d23a0e368b37ef43a0cd92e74b7a326bf70849d06d07c4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/PreRasterComputeDispatcher.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/PreRasterComputeDispatcher.java",
+      "sha256": "2ad278fe8b898d15d8ee6134ad2286c2e7c55432f79c149dcefff5efb62555d7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/RwImageStoreExtractor.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/RwImageStoreExtractor.java",
+      "sha256": "397a8cdba0d8058d095b12492f38ed20912e7ad47bd8d00c779ccf821c8c15ae"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/SamplerAliasDeduplicator.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/SamplerAliasDeduplicator.java",
+      "sha256": "d5b7467f1ad43754ec3b31be98ad0d48208659236219bf16e92adb62ff3ccf14"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/SamplerToStorageImageRewriter.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/SamplerToStorageImageRewriter.java",
+      "sha256": "884d95a44efcd4eae66a8ba8e8936b9f8fe907a84a76e22b79aaa6938e48f297"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/ShaderTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/ShaderTransformer.java",
+      "sha256": "4bbe404944fa5f7b3237677d0a534690f5205ebc9e266ad77d312fb6fcbdc416"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/TextureTransformer.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/TextureTransformer.java",
+      "sha256": "ac4eb7a692720e89f8b54fed1ae92ed14efb7f0baca36175eaefa09ef1e2bd6f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/TransformPatcher.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/TransformPatcher.java",
+      "sha256": "a961a5da750ee665cccbc7847ca10040b1dd662868088cb643312949a6ce140e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/AttributeParameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/AttributeParameters.java",
+      "sha256": "61f6a8edebccee05919072fc815cfcc18537f56192fb9b962ba3ce0aeb594852"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/CeleritasTerrainParameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/CeleritasTerrainParameters.java",
+      "sha256": "73d2952ec30427ebba5f5aebd3840067042192bd33793a74184c2bc59c4940b1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/ComputeParameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/ComputeParameters.java",
+      "sha256": "c17b84e072e81e7a418129d6af32dab6269bafe6ee9597b89738da4421498c92"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/DHParameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/DHParameters.java",
+      "sha256": "1d613b0ea4d9c3d9cf80ca9f57ed74614d7bd9e7680cdd154027b995a3e589c7"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/Parameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/Parameters.java",
+      "sha256": "db44d29e868de2b67edfcd2bebaa69d4142654c79829e0e465135492da309cda"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/TextureStageParameters.java",
+      "upstream": "src/main/java/net/coderbot/iris/pipeline/transform/parameter/TextureStageParameters.java",
+      "sha256": "abce6b2db7afbbe9cbea97afcd43656190203ef67c38a3ae4bac835487f94ea4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/BufferFlipper.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/BufferFlipper.java",
+      "sha256": "8dd783297d4cabc23abee6f480da6366e2a161d693f9b3a42de5a05333531140"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/CenterDepthSampler.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/CenterDepthSampler.java",
+      "sha256": "7f03e0ae3375992dd329db9ef3ee4d7f5d949a87bc98631d16be518bbdf169c2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/CompositeRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/CompositeRenderer.java",
+      "sha256": "fc280b1c4deb3efbd061669aa7e6039072731237fb36dc68caf7cab926073768"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/FinalPassRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/FinalPassRenderer.java",
+      "sha256": "25228ac12e8628438b745be9aa77d999baf698a1e9ef0e4d39b4ed142e5bc463"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/FullScreenQuadRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/FullScreenQuadRenderer.java",
+      "sha256": "5e0ba62a2970a60b3d45d9231d88e1c8a335f5c3c79dace5dbe028926fa82b89"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/postprocess/ProgramBuildContext.java",
+      "upstream": "src/main/java/net/coderbot/iris/postprocess/ProgramBuildContext.java",
+      "sha256": "36b4dc9073e4fbf39edb1b86139670a26e87c214c07143cc1583db5efbecaea6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/ColorTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/ColorTexture.java",
+      "sha256": "160c5b0298b099f885c79c52fb45f5428ae4ac00c7be5c7c42b04c4ba630270f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/DepthTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/DepthTexture.java",
+      "sha256": "494c2798c4ff2d9cdc7309e3ff69ce93cd625309635854976325550bbabd155f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/IRenderTargetExt.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/IRenderTargetExt.java",
+      "sha256": "c0048f0f5b2bc47bbc8fe76574cdda1e8d34d7b7a6445827f890e13526b961e5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedCustomTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedCustomTexture.java",
+      "sha256": "146c192f4401e51bbf9acbe28afe493ac03c162703a07e308ec8ccb9648a9273"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedNoiseTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedNoiseTexture.java",
+      "sha256": "4b126925f59c7cdeb2e91e945cda177803610a3df8775fd2aa755c2ac295b15f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedSingleColorTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/NativeImageBackedSingleColorTexture.java",
+      "sha256": "569d2e47bf53faf616d501e4332176d82dfd2558916b267a1e2545f29ebdfaf1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/NoiseTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/NoiseTexture.java",
+      "sha256": "775fe20ed892cab822226e37029173330ec1d5b45a6b5876fce34c5e1eafe816"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/ParityFlipState.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/ParityFlipState.java",
+      "sha256": "644ca54a80d7ed9cf263b737e1ead4ca527714f3975bb6f9805c8f6fc67d3598"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/RenderTarget.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/RenderTarget.java",
+      "sha256": "f70c5fcf712da8c6247cef01205d715f0307563b1882a4a6b64e40e5890c9a0d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/RenderTargets.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/RenderTargets.java",
+      "sha256": "b63cfcf28122d93bb9feaa29bde5820f82c66928d77667b70c1597fcf4216f9f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/rendertarget/SingleColorTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/rendertarget/SingleColorTexture.java",
+      "sha256": "ab10ae27b0dd0830d9804f2c618ee6a228837c4de75ee27bb17420aa299b2d0c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/samplers/IrisImages.java",
+      "upstream": "src/main/java/net/coderbot/iris/samplers/IrisImages.java",
+      "sha256": "9492bac5b1b96bae42165ed2ac0cfdfaaa6ff2ace48fb86d05ee852a869da7db"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/samplers/IrisSamplers.java",
+      "upstream": "src/main/java/net/coderbot/iris/samplers/IrisSamplers.java",
+      "sha256": "b191cc76658eadca2c35ca2a29c960749f64a828b7989846f953a9432d35a9df"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/CloudSetting.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/CloudSetting.java",
+      "sha256": "70d51d55c0c8cbd3c442ed0ef1a6fb2dafba957ad56424d1ad4533ddf98b2f71"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/CommentDirective.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/CommentDirective.java",
+      "sha256": "3f23039d7781934440081627e5faecc8d614360f212ee0313e3c4cdd739345b9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/CommentDirectiveParser.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/CommentDirectiveParser.java",
+      "sha256": "6bc8dd4c944f999bdfb34acb30fce41ef45bc337bc4c17d293c16f0ca7590804"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ComputeDirectiveParser.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ComputeDirectiveParser.java",
+      "sha256": "76283c32009aedea5c51d2511fa3e4de9f1af8f02d0277f5e18084bbd7b5eb48"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ComputeSource.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ComputeSource.java",
+      "sha256": "b5102f19b503a2b8ab4a323a746f31c6dc1057349532722f8187466ec847adfd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ConstDirectiveParser.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ConstDirectiveParser.java",
+      "sha256": "a7766e598f24903f8e95ff6fe0fb2ae04a739362a3e5f8b81edc8d27a1c2b540"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/DimensionFlatteningMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/DimensionFlatteningMap.java",
+      "sha256": "7181bee84499ee93790982192dc0b97cec5a5a2c98dc0423af1ce038f851e0a1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/DimensionId.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/DimensionId.java",
+      "sha256": "6ea3b5bf54820773626a0284197fd01cd21789e58e968efaeccac3dbdda267a8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/DirectiveHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/DirectiveHolder.java",
+      "sha256": "75a53024cdde4a7cfa441e5b4193b0544e2d7826dc02ab584fef290ea245c129"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/DispatchingDirectiveHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/DispatchingDirectiveHolder.java",
+      "sha256": "c4c41e3b22fcff31dfbb05617fdf67ee081a7bfc3c2d8e14dffbba864f958b75"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/FilledIndirectPointer.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/FilledIndirectPointer.java",
+      "sha256": "f5d378441acae2541dd93e5935159f6f5ddb07fb53ed54b5b2ee3310b7961d59"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/IdMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/IdMap.java",
+      "sha256": "abdf2157d8384b265b42fdd7f26001bc5adaadf8e2f9d1c0021ce3e9ff1a6a05"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/IndirectPointer.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/IndirectPointer.java",
+      "sha256": "8c63f72b8a1979c074052cfb6fe35c47613420af53fd2ed166139e140c25c045"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/IrisLimits.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/IrisLimits.java",
+      "sha256": "1ce922bc32593717c81c355fdfe84671c517a15f3720a90f1a3972557428e0d4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/LanguageMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/LanguageMap.java",
+      "sha256": "8d2e7619939e5ee36270f9b7cdc2b8d2197c68846859f2d930281228bd1aa1b2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/LegacyIdMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/LegacyIdMap.java",
+      "sha256": "d3ad224670523b0fdaec7e3a6973898687f2020dd4dc7922034c0f84e5ad0a65"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/OptionalBoolean.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/OptionalBoolean.java",
+      "sha256": "06adfc92ace3e5c396f8023c79dfd843e53014c4dc17d22ff421a2b05a76a325"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/OrderBackedProperties.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/OrderBackedProperties.java",
+      "sha256": "a7897c18fe2b98386829488c34fb3094e582f2db0fe73eaa82ecca76770f17b8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/PackDirectives.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/PackDirectives.java",
+      "sha256": "c237778c306c6f57aa3a4bf9c8d8fad5b2952e42e5d620b8189a65ffd35bc3df"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/PackRenderTargetDirectives.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/PackRenderTargetDirectives.java",
+      "sha256": "de053bfde818ac54410d00b13f3f5b6caa5c0d85c30e49d4611c09c31e6ef14d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/PackShadowDirectives.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/PackShadowDirectives.java",
+      "sha256": "87e3ad6473680d91e9879f912f9e0856132ff81802bf0807a153e4c2d5ad9acd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ParticleRenderingSettings.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ParticleRenderingSettings.java",
+      "sha256": "b5ca47f9fd8fb4f34f2f47bd1fc5bd09a6058197de1aa5b61158c52b7afdea81"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ProgramDirectives.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ProgramDirectives.java",
+      "sha256": "d79b2e1153def6889a12376f9759ab044c0349d8002b7f338aedbfadbaf1441d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ProgramFallbackResolver.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ProgramFallbackResolver.java",
+      "sha256": "d2f60fb41f41ad9726bab540c8d98ef2fccbf07d1758e9d68795c3a1a55d2e86"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ProgramSet.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ProgramSet.java",
+      "sha256": "9fde57ecca554d40a867d839227110430a9cc7b89fbc71298e08ae1bbcf28d1c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ProgramSource.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ProgramSource.java",
+      "sha256": "03d012650fb7e125f2f758539abb9e1c494d232363c60611469ad624b45e2dfc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ShaderPack.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ShaderPack.java",
+      "sha256": "7e15010f689e7d1d6eddf5b1e31c296c1056150644ad5a708667d658210fc118"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ShaderPackWorkarounds.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ShaderPackWorkarounds.java",
+      "sha256": "ff7ad929f6061d59b7c0e13e8765cd647e3253d0d4e14261c0ba13e72e2669f0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ShaderProperties.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ShaderProperties.java",
+      "sha256": "6ef138584c1d43bf7beadb32280e424731621b5620c4a9275975792078f4a3a4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/ShadowCullState.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/ShadowCullState.java",
+      "sha256": "71229890ccf263854bcd44725bb6a85726937e55296ff60ee557445bc33ee87e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/StringPair.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/StringPair.java",
+      "sha256": "0244d679ed1e060ebcc200223a98c07dc81b428569565ddcbe249980dac73dc4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/discovery/ShaderpackDirectoryManager.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/discovery/ShaderpackDirectoryManager.java",
+      "sha256": "c49904e1637b1fa60e58a4a04e2d79a3aa23cdb6e1d5af1f5b9a70b51b537ad3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/error/RusticError.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/error/RusticError.java",
+      "sha256": "320cf95d9ad1d4c3f58786a4da88dd534342d07f7844769a6b56e83bded5d345"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/include/AbsolutePackPath.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/include/AbsolutePackPath.java",
+      "sha256": "187c8476c6d4e886162b5300bbb9e4bd6f4e4e41b4231a249c4d9cabf112685d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/include/FileNode.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/include/FileNode.java",
+      "sha256": "9920f408716290f950dd60eba4c7857a2010d5875de7f22d06890611a8f24478"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/include/IncludeGraph.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/include/IncludeGraph.java",
+      "sha256": "4b07cc38778b828c53948578e2fc1bed833dd32b5cb47e6762be87fa60b862e9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/include/IncludeProcessor.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/include/IncludeProcessor.java",
+      "sha256": "3cc57ce203f1800929b539a3cf31ded8b2db0a562c1f94223d6b80ff7328c1e3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/include/ShaderPackSourceNames.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/include/ShaderPackSourceNames.java",
+      "sha256": "d75d9b2d5cab43e0cd8bde3a377c3d65aa6b68c26306be498bb54c25d5a7cd2f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramArrayId.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramArrayId.java",
+      "sha256": "eb72eb69bfd4685ba898518c220d37dbc265b73647d37d4bcddf40cf963114c3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramGroup.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramGroup.java",
+      "sha256": "64cbe54e881e2fcceb859a212099b94bcb1c1e213ced9ee4242c1139d63a3736"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramId.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/loading/ProgramId.java",
+      "sha256": "5b6bbd603a741d4c1c6f2a6492db1da61240b435aa4d8151241678e79e0fcc08"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/loading/SourceSet.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/loading/SourceSet.java",
+      "sha256": "f65a49359d4f41c0c0bbdbef9b870df410bc846b55dd4d5b7053f2e47b81347d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockEntry.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockEntry.java",
+      "sha256": "ff97a1ad9619128ca32b2c4ab7068a113594ce9dc1e82e255614a11f5f7675de"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockMatch.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockMatch.java",
+      "sha256": "995f672cbcebc479c7cbc10bb1ab997057ec1f01d86a2f7d17cc0b7ba55577a0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockRenderType.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/BlockRenderType.java",
+      "sha256": "7a46fd6cebb243e0549d07076a293f58dba4f2cb27fc3691c672c10308a11ba1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/EntityFlatteningMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/EntityFlatteningMap.java",
+      "sha256": "6fa400dc62b4c7246f7f6d75c0ece3a37ad616f58c605fa64801974ae5289522"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/FlatteningMap.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/FlatteningMap.java",
+      "sha256": "4e189f16e2551b7eb7104dfdb36413502f7b5c4916f52a98aaaf818bf7b648ac"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/NamespacedId.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/NamespacedId.java",
+      "sha256": "c5015ebdbf78b13ec9613037664f3a7430604302b7465aa8e017856d45833893"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/materialmap/PropertiesTokenizer.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/materialmap/PropertiesTokenizer.java",
+      "sha256": "cacf8a2703130472aca3d4a5f3d049e1e429c9b73177b9f27a74ad62323c9fbd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/BaseOption.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/BaseOption.java",
+      "sha256": "9c419e5d87f9ee509e5b9e0f504539581672db40e9571c58be83111e0036109b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/BooleanOption.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/BooleanOption.java",
+      "sha256": "9698debc3df1fd38b06cc26f04698bcae38059503f3038337ca3213dcd339e22"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/MergedBooleanOption.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/MergedBooleanOption.java",
+      "sha256": "8fcfa9f72312ac6f698583900bda8f15be9c12a092d7a65c161e072e4ae210b5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/MergedStringOption.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/MergedStringOption.java",
+      "sha256": "d1ded1a9768d9129f054e853825d90e45fdb3ceb60bb0cf3b80c8d0558d2bd7f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/OptionAnnotatedSource.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/OptionAnnotatedSource.java",
+      "sha256": "569dcde256bcf44a8f30f4c9f80ed44ec27bd790ee61d0f39d98d280a97846a0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/OptionLocation.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/OptionLocation.java",
+      "sha256": "b18d8a996324c5f0462d4ba8e4fbd9951f89f73821f5a273a7d948917e2ea566"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/OptionSet.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/OptionSet.java",
+      "sha256": "b30cb487ce944554e0c7991eb7a177fc57608b18d349dba3d1eb11fe4d41677f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/OptionTests.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/OptionTests.java",
+      "sha256": "90a5737d7ee3244df5f138ea65f9954426d63c92db80a0e9020e89a2d12d7539"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/OptionType.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/OptionType.java",
+      "sha256": "d08984fe784583ff82659e10d684ee20f0e3785d0f8dcb490a9e7947c9ad7adc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/Profile.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/Profile.java",
+      "sha256": "50027c5bd6396797eb719c3574ec31b8faf448703b6241019b5bb85f6d8e0a86"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/ProfileSet.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/ProfileSet.java",
+      "sha256": "dbcf46498668fa412f0264189fe3fb48ef854b57608b6dbcd2c83d57c7860b4b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/ShaderPackOptions.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/ShaderPackOptions.java",
+      "sha256": "6b7ae068d64003473185bae8ef3b13ab1a9328037e93ee6f7d29f8e686b08eab"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/StringOption.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/StringOption.java",
+      "sha256": "a6dcb210614577dfcd1f87162b904af74479404924746166fe9fbf473100ce85"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuBooleanOptionElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuBooleanOptionElement.java",
+      "sha256": "f037c5898ff6f8143032593dec7fce87bac7c8ce28a6afe8f50f08a4e5276a53"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuContainer.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuContainer.java",
+      "sha256": "1894dc3ce848899f1d540b0c93ae6352ae833b9c7e39ac2a39f5d0672429b803"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuElement.java",
+      "sha256": "7af31495481b11736b3280b5b2d32b6ab0a72d951f031ac30bf3206f0bb12d94"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuElementScreen.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuElementScreen.java",
+      "sha256": "e406e39794f88e3d76f69c5b95dc5d441a73a338cd550da31f96ec0625994a7e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuLinkElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuLinkElement.java",
+      "sha256": "34b0c1bae27ddc381d356ca413f3427c04b0f4676583d210cdaa30543d6b01ac"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuMainElementScreen.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuMainElementScreen.java",
+      "sha256": "2abe055cedc89a89fab207fcc64932480446b8f002de87d366cdfbaf1131c806"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuOptionElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuOptionElement.java",
+      "sha256": "de4c28f69ab276842eb03b9c9c40e4af2fffb6f22986bee2b4ddf02c797daabd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuProfileElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuProfileElement.java",
+      "sha256": "8bdebf95f19202e66358a8bd37d7836acfa4065e01c026b7f6b9cbc09239d941"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuStringOptionElement.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuStringOptionElement.java",
+      "sha256": "a9f59a0fb5a2f8c001336b12f4455184116f0807ce6157d6443ea4d8bc8b707c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuSubElementScreen.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/OptionMenuSubElementScreen.java",
+      "sha256": "c97bc32bafe356a8caf0229f528fee7d84300726c649b4b20b421ea43984f076"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/ProfileElementTracker.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/ProfileElementTracker.java",
+      "sha256": "33cae999eb3d58a40e1e2d8de3897cb069d5318d954ca980bd16f6a3c0c95f60"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/menu/ShaderSearchEngine.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/menu/ShaderSearchEngine.java",
+      "sha256": "ad1177c1682e088640d68b37055b483d729d12b05cfab488f4d56cfd7f189023"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/values/ImmutableOptionValues.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/values/ImmutableOptionValues.java",
+      "sha256": "468df0f19fa8a92fea0f9be9918724cb6cf16144764a4f16b43f8aae67bef472"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/values/MutableOptionValues.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/values/MutableOptionValues.java",
+      "sha256": "df5d2f070158c842dd260cce8b5708571081ee840228bc9dc8908f9f9fa746ce"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/option/values/OptionValues.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/option/values/OptionValues.java",
+      "sha256": "733e6b27740f20103383cf61a8542e0810560b1dabf65a88acaebcf4d864eeb0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/parsing/BooleanParser.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/parsing/BooleanParser.java",
+      "sha256": "2bedee2f30dd3eaee02524d443e47bdfc0acc89b655b66a83d62a1a727685177"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/parsing/ParsedString.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/parsing/ParsedString.java",
+      "sha256": "7fa1c1ad6034c1336c33a2692f5a864d5ae3ce13fd1b4d27c3740b4109d40944"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/GlslCollectingListener.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/GlslCollectingListener.java",
+      "sha256": "e9ac996142c9bffa0c22a28174fb0987c339f7d3b4829089c4c4e8a89f717160"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/JcppProcessor.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/JcppProcessor.java",
+      "sha256": "09e7fde3c0ca62f5b6093fb8ab715b52d7544d63f23b81a5f8ed48a5699b5425"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PreprocessedSourceCache.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PreprocessedSourceCache.java",
+      "sha256": "abf7cbe281f2ee043d70248ed54e8e4be2481a28aa82d746754c372205d2bcf4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertiesCommentListener.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertiesCommentListener.java",
+      "sha256": "163b8b5ec1d791f0c572facec20f705a183c7295afaa71fc3e260bbfd7225ecc"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertiesPreprocessor.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertiesPreprocessor.java",
+      "sha256": "a69a345d2b0bb276c4716871dea38f375545cd698e88d90bb842ef1a7dfe01f2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertyCollectingListener.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/preprocessor/PropertyCollectingListener.java",
+      "sha256": "ccbda7eaa8ea6262b4db196081174c54fbe76aa5100118ca09fd62ebe895fa51"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/texture/CustomTextureData.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/texture/CustomTextureData.java",
+      "sha256": "61d52e2ff3f30f6aa56bdfca2b49999cebfd9e0fa5fc3cdadaec648f767e1315"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/texture/TextureFilteringData.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/texture/TextureFilteringData.java",
+      "sha256": "5565918257ed63992ded5bbf15825f37bc58ce6519a8bd90eba3e6d533180494"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/texture/TextureStage.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/texture/TextureStage.java",
+      "sha256": "38eae92650862da2f32ae6decb9cd0a1b935faac61878669c4445a46e99e4396"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/transform/StringTransformations.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/transform/StringTransformations.java",
+      "sha256": "ad6b74671b22585b8699cd05a1e3324e14abc5bb52743f3ab35d55d4be8d05bd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/transform/Transformations.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/transform/Transformations.java",
+      "sha256": "d7a323405f95718d247cdc2eac0e00236ee6c5ea5c51c50abf38ded625ac8a5c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shaderpack/transform/line/LineTransform.java",
+      "upstream": "src/main/java/net/coderbot/iris/shaderpack/transform/line/LineTransform.java",
+      "sha256": "6c3c6c16e0b5e42705fd43e6af26bb1e5757f93d1b2b3c53d4004d3466adb7a6"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadow/ShadowMatrices.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadow/ShadowMatrices.java",
+      "sha256": "adcc353d6ce0e283c861638d2bbe3ccea14cf3687c71d21f36075e317d268fa0"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/CullingDataCache.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/CullingDataCache.java",
+      "sha256": "0373148089a040f649428bb74f2cf10678c38ffe4958b7b7bb004571411bd35f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/Matrix4fAccess.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/Matrix4fAccess.java",
+      "sha256": "ec20b338c2a6deaa7fb0534e9a44da6af55cd87e0a5546028ff118de1124da9e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/ShadowCompositeRenderer.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/ShadowCompositeRenderer.java",
+      "sha256": "0ac8e035af031cf556f608f62cb44ae3d04460ef2ef14cbed4dea00ba094fd83"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/ShadowGraphGate.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/ShadowGraphGate.java",
+      "sha256": "139502f3e6a5d9fb363c890e39af6fdb88d0837e76def6affb34b97dd1a6c1af"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/ShadowRenderTargets.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/ShadowRenderTargets.java",
+      "sha256": "f7247765b335251a7ec6a24587f7f6cb6852ecceebc2e83a9c80cb1a2a6b17f8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/ShadowRenderingState.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/ShadowRenderingState.java",
+      "sha256": "27538ec739ec83d65ad111b321994eab89acb151944ce0d2528111deff4230d5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/BoxCuller.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/BoxCuller.java",
+      "sha256": "99d98ea4043befbbdc8aee07967e637696d405e0d9ef948cf6edf9ea599523f9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/CullEverythingFrustum.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/CullEverythingFrustum.java",
+      "sha256": "451977e2e25407bfeaabae722deaa629553112a9237c6293d3da8d7129ea3197"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/FrustumHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/FrustumHolder.java",
+      "sha256": "bf99173ac091d39a8aa79a272e442c4cef13afcae4b6166b32ee48a092247f55"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/AdvancedShadowCullingFrustum.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/AdvancedShadowCullingFrustum.java",
+      "sha256": "e085df7d6eeed9b825be713b33433d9c70e81641c250fb1e5e4c4e5712127282"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/BaseClippingPlanes.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/BaseClippingPlanes.java",
+      "sha256": "8288f217bb97ea1b22cab555159f1ee79209ea22d0642134da14c6a1cf1ebcc4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/NeighboringPlaneSet.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/NeighboringPlaneSet.java",
+      "sha256": "c9ff67902ba1cb1c0c738972ec82bbc77f5644b0ca2f2573005d48ccc5b54da3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/SafeZoneCullingFrustum.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/advanced/SafeZoneCullingFrustum.java",
+      "sha256": "58be9451d871faca09a3c2df0afac2e3ad2683e89ffb47028c4a0408bdeedd31"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/fallback/BoxCullingFrustum.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/fallback/BoxCullingFrustum.java",
+      "sha256": "5487af5b707881398bc0c72a3a0d03bf3bdb219e519cb0bba155072fd18c4ab9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/shadows/frustum/fallback/NonCullingFrustum.java",
+      "upstream": "src/main/java/net/coderbot/iris/shadows/frustum/fallback/NonCullingFrustum.java",
+      "sha256": "dccf4025b3b08553eb448b55b83dd06d58bf9315b53d8198ab91d1d502dbfc3d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/format/LabPBRTextureFormat.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/format/LabPBRTextureFormat.java",
+      "sha256": "421c0c74fd7373e95f208849a89d14d381504efb29ca33f009c0aac89e9380b3"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/format/TextureFormat.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/format/TextureFormat.java",
+      "sha256": "bd93e83952dd0b4503745f51060679a72cf0706bffdddae43dcb11f81ceeed4c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/format/TextureFormatLoader.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/format/TextureFormatLoader.java",
+      "sha256": "700f9c0e0840d2166f6431dde3bce09c553c79d4e59b70c1b943156bbab33e3b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/format/TextureFormatRegistry.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/format/TextureFormatRegistry.java",
+      "sha256": "5db7c4706aecd2b8b4a779d5148ab6968ff176e5e8ea8fb0ea5280b447a189cf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/mipmap/AbstractMipmapGenerator.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/mipmap/AbstractMipmapGenerator.java",
+      "sha256": "6ea8dda842ad376113f77500549492c9397a65be2485efb597a64e2da861c9ed"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/mipmap/ChannelMipmapGenerator.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/mipmap/ChannelMipmapGenerator.java",
+      "sha256": "79280a850e650492771ef2097ebb2fd33b3befc36f5ab918c772dc97a77e0753"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/mipmap/CustomMipmapGenerator.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/mipmap/CustomMipmapGenerator.java",
+      "sha256": "871aab1f44f713a092160a07d4e4e205cf3bd2111783debc7caa790e99a77f61"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/mipmap/DiscreteBlendFunction.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/mipmap/DiscreteBlendFunction.java",
+      "sha256": "a57c968ab095232db1618ac324074e576482afd79a9f258ddcb9848745483b0a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/mipmap/LinearBlendFunction.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/mipmap/LinearBlendFunction.java",
+      "sha256": "3c14b75ebd513165524fd69507c892a48bd27e901fe00e4f6411da1629b2a38e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRAtlasHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRAtlasHolder.java",
+      "sha256": "1edf3c661b80dbb6626936430978dc365299c1c8b03f9bb0b466ed6494bee130"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRAtlasTexture.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRAtlasTexture.java",
+      "sha256": "d19e3c0fb8a24f9ea4ea34aba9cc2d537a2995dcac4df0bfc7393c901a164eab"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRResourceIndex.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRResourceIndex.java",
+      "sha256": "9b9fe3fc8ff95b570a809984225fee8b5074664084ab23d31d8590e39272f81d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRSpriteHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRSpriteHolder.java",
+      "sha256": "253b5ddf1981a85b9d360fcffb145d15083da1362cf12c649560710a52f62fb9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRTextureHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRTextureHolder.java",
+      "sha256": "8659aec6b4e895c923572685633d85fb56f57c40cb32ccc1b26ab637f4f3ba82"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRTextureManager.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRTextureManager.java",
+      "sha256": "b5361c7715d5bbda3db0546fe2802622ef1a74a0857df8261e8c5372ce1d0044"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/PBRType.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/PBRType.java",
+      "sha256": "ac1203cca93ce184e8b49efcdb80408202cbb6f603c4dcc7f1cd7eb53243d763"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/TextureAtlasExtension.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/TextureAtlasExtension.java",
+      "sha256": "fda06a0638871bab4b884cea603b34a93ff3adac415db8dba874d293f9e90737"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/TextureAtlasSpriteExtension.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/TextureAtlasSpriteExtension.java",
+      "sha256": "60c2b44d7bf2e39b902531a33a2c0e7c4ae6957859fca754437a58dbadbbb369"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/loader/AtlasPBRLoader.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/loader/AtlasPBRLoader.java",
+      "sha256": "6397bce04b59a844b5dfd12f491c69a33c46052d9c037adaf8076a9e3a157acd"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/loader/PBRTextureLoader.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/loader/PBRTextureLoader.java",
+      "sha256": "88a626bc4ed9e2857ed34903408c6c3faacf7d55bed81b966ef555b01bc0529b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/loader/PBRTextureLoaderRegistry.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/loader/PBRTextureLoaderRegistry.java",
+      "sha256": "5c3763c7e770f2f48531e2b5270087f82bb2d03da257cf949f8d35f070d02e72"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/loader/SimplePBRLoader.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/loader/SimplePBRLoader.java",
+      "sha256": "e7cb0fdf78026726abbfeb80cbbcdd76e24f88460e03ab9b1178c7402286cfde"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/pbr/loader/TextureAtlasSpriteInfo.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/pbr/loader/TextureAtlasSpriteInfo.java",
+      "sha256": "655325665e5551f55ec309da770062e2a3eaa6cd0b679c36dce2309a1af8c305"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/util/ImageManipulationUtil.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/util/ImageManipulationUtil.java",
+      "sha256": "03541d41fc72b348aad4dbd7e582f830b74ca0dc9d61a92b82d7f4a1f821a94a"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/util/TextureExporter.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/util/TextureExporter.java",
+      "sha256": "e884723494e770b13a013a4e8571a71521e22f67f6e2783f689afcc53b34a528"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/texture/util/TextureManipulationUtil.java",
+      "upstream": "src/main/java/net/coderbot/iris/texture/util/TextureManipulationUtil.java",
+      "sha256": "89028768aa4b5d36a815f1650ab180e4bdbf57dc3302d36c428ec9d245452626"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/BiomeUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/BiomeUniforms.java",
+      "sha256": "59918d670dc2d9643eda7add72541fb258ac6bdef75b263e0d851e4f13c36a9d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/CameraUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/CameraUniforms.java",
+      "sha256": "1d9ec304e618057e334123945cd09edebf33b385a9cf97061a6759b10c5b0dfb"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/CapturedRenderingState.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/CapturedRenderingState.java",
+      "sha256": "edd7ad43e5ec4e3fc3673e8c2295b55b87f2596985c672c6c2b76021f87b2a6d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/CelestialUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/CelestialUniforms.java",
+      "sha256": "c642bd3a77ad7f6100f0376838fcd04107e78927dd2f6730f66bb3346513e7b5"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/CommonUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/CommonUniforms.java",
+      "sha256": "5529fde183870fc620bbc9fedbdd611b280f4c1ceef0be5b2c9a8cdf6bd5f19f"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/EndFlashStorage.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/EndFlashStorage.java",
+      "sha256": "adae99ae391b44ac1838f44ce0050fa49473277305b03fa8ff6b188dab993907"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/EntityIdHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/EntityIdHelper.java",
+      "sha256": "e8dfcdffd56b1fed7b8ecfdeb7d58eddfbe9bc253475bd7adaa0bd8e374033a4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/ExternallyManagedUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/ExternallyManagedUniforms.java",
+      "sha256": "77426c0799dbc9ed9d528d4dcd509e95e27a0ea39a6a42b74c3c6dea8dd4e839"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/FogUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/FogUniforms.java",
+      "sha256": "0ef2fcacd1c9d1ab8ef32ec661ab1785bc12f2d6281e174fe899824d2caaac25"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/FrameUpdateNotifier.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/FrameUpdateNotifier.java",
+      "sha256": "bb8163fdefc67d5f23e2867a6a051921c29e7242fd483beb37f8cf9c9502b134"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/HardcodedCustomUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/HardcodedCustomUniforms.java",
+      "sha256": "3c01cf7655e66e143ec2e745a5a255f8b4e655720d5feab1c06ae7696ac29f3e"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/IdMapUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/IdMapUniforms.java",
+      "sha256": "511594b2730dc5d1a0edc3c905da4cc9f9357afba80f0e56b2587f80cbac6641"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/IrisExclusiveUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/IrisExclusiveUniforms.java",
+      "sha256": "8f5ee464cd01c33c1bf1c073d65a3d24d494b284c05ae5764b299d1db48a32bf"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/IrisInternalUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/IrisInternalUniforms.java",
+      "sha256": "8401fd0f70f42b04fefdbe95702dce9eac8191d23d18df7e54848329e44e11f4"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/ItemIdManager.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/ItemIdManager.java",
+      "sha256": "15a591794045c6a9de5375e38332524e2a7224aeb09bdf77d94f08bbdbcae52d"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/ItemMaterialHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/ItemMaterialHelper.java",
+      "sha256": "db98ff99552d8ca9dcad2a528e26ede8b2a31d52a409ee2a99006c24ba635efa"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/MatrixUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/MatrixUniforms.java",
+      "sha256": "a2c31bfa339a7f8c2e5337655a7f9b334904d2be66ab5a4efaab9865bf858bc8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/PerFrameUniformBlockHarvester.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/PerFrameUniformBlockHarvester.java",
+      "sha256": "60bc0edefcd9c33ed459e78918a23e21203c8599a73aaf3b3a5a3b68d03b4710"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/SystemTimeUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/SystemTimeUniforms.java",
+      "sha256": "825b63a9e31f4dc793d113b592adafd1f76f063986cb6f92ffff820f14c3c4a1"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/VanillaBiomeList.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/VanillaBiomeList.java",
+      "sha256": "7e37656f747c157d9b1dc4364ca6a1da86fa55570b44d65431b684d40a3d0347"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/ViewportUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/ViewportUniforms.java",
+      "sha256": "c3e6b481c9d0c8bfd16ccc97b2d9c38f78efd67c5dd75cb58c2f9b473227a7ab"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/WorldTimeUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/WorldTimeUniforms.java",
+      "sha256": "1dc341697241bbbb51306c33b49d7d9f2d65bb642e530074b10b0c1fa8940757"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/builtin/BuiltinReplacementUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/builtin/BuiltinReplacementUniforms.java",
+      "sha256": "5f8fdcd82da024a5819abc917b7337e2802c760a13aebbddb52e485a9d6d8731"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/CustomUniformFixedInputUniformsHolder.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/CustomUniformFixedInputUniformsHolder.java",
+      "sha256": "3f30663d36d3096671721bcb480287e018dd004980176c4d13ecf1cc3f079090"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/CustomUniforms.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/CustomUniforms.java",
+      "sha256": "116b6f7a549f3923728959cd095ccbd203c639f63e4465fdff93b9d444d80fb2"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/BooleanCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/BooleanCachedUniform.java",
+      "sha256": "1a47622bbcf6f700691bbe15c79134913a682abcf801fc12802f3a82d4822ec9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/CachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/CachedUniform.java",
+      "sha256": "9d10e6f373bb6783c1dbc890efdba0502cea6cdc7a62d0087fc78c5c8e5ef49c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float2VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float2VectorCachedUniform.java",
+      "sha256": "ef49c7cd4d402f9e203a6e946bc53883a1b689bfbca7253082b33c256861db17"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float3VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float3VectorCachedUniform.java",
+      "sha256": "ea827e231af624018563b1892a3705b0a7b93b578204cb28e1061eec245ed466"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float4MatrixCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float4MatrixCachedUniform.java",
+      "sha256": "08b852e98ab4e1665b119b8ef8b8a0093f152c4952862da78b3b1cbabe0b1c53"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float4VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Float4VectorCachedUniform.java",
+      "sha256": "df70eb0de02488e252a42be3aeb7fe69f6fa91c218d59c1a175c0900e8166b69"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/FloatCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/FloatCachedUniform.java",
+      "sha256": "a9ac5d2c71972bf29a3138dc17feea364a459dae35745095afb4cab57fc7212c"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Int2VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Int2VectorCachedUniform.java",
+      "sha256": "8564ad2a9b980bd757cf05d9d16910f5056a840f96a722a9fec25c5062119632"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Int3VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/Int3VectorCachedUniform.java",
+      "sha256": "bb1d0b9101f55faa87668fc5a6bccc4c2dfc52fc1e157344224387bd7919f979"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/IntCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/IntCachedUniform.java",
+      "sha256": "c206beaf16ed8869c9aa7c18fa30ce5cb3191fe76c29b5f07dc53b5d3b7b75a8"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/custom/cached/VectorCachedUniform.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/custom/cached/VectorCachedUniform.java",
+      "sha256": "3d15c9655a358c58c381d10b3abf57e90bba28d0b3cccc166ef158ddaf270e31"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/transforms/SmoothedFloat.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/transforms/SmoothedFloat.java",
+      "sha256": "9f4ba0e8239d889443b1b36438e01fb024ca8e4d6443bf019de865ced44ca457"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/uniforms/transforms/SmoothedVec2f.java",
+      "upstream": "src/main/java/net/coderbot/iris/uniforms/transforms/SmoothedVec2f.java",
+      "sha256": "0da25d077fc24e0d83f156ebb5c1ef8b1ab8701f4b1ace2b2793eefa923de2f9"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/BlockSensitiveBufferBuilder.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/BlockSensitiveBufferBuilder.java",
+      "sha256": "69095f6234e0e3189628989a045ff08976b75c8a2330a3c0632a172ff5c2db52"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/BufferBuilderPolygonView.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/BufferBuilderPolygonView.java",
+      "sha256": "b96e68181278aea2d7f981994d33766fb5d9b4283651db8ec4b1d1c0da15057b"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/ExtendedDataHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/ExtendedDataHelper.java",
+      "sha256": "f78d32d4bb3e5e3412d4006e586f3d637da29e57b25a6aa33558f943d0eed062"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/ExtendingBufferBuilder.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/ExtendingBufferBuilder.java",
+      "sha256": "0424df430c3014d34fc99b967b4f3680578e8f89d79645e574b299458e097470"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/IrisQuadView.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/IrisQuadView.java",
+      "sha256": "f13ffd4ee93907a2b1445fbf098ead484c6e18641358cfb997115f8ccfd5fd76"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/NormI8.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/NormI8.java",
+      "sha256": "fc31596f24de9b6bca2558382dc7ceff53577ddd026928a5782a479c62ee0722"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/NormalHelper.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/NormalHelper.java",
+      "sha256": "8b2d9000fa35d244bdf5cea8e92c6011a8fd994f6a5315029a24c687c4c44a27"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/PolygonView.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/PolygonView.java",
+      "sha256": "f8bd7acb0a2a745fbf5fdaf2e273feb1f2a4f56743fbc9b38dab451ad6b4ae25"
+    },
+    {
+      "path": "src/main/java/net/coderbot/iris/vertices/TriView.java",
+      "upstream": "src/main/java/net/coderbot/iris/vertices/TriView.java",
+      "sha256": "97b0f3de51f8f212edb797c2b5787d715ae42b2d25b389ef0087e00f6db2f2ac"
+    },
+    {
+      "path": "src/main/java/net/irisshaders/iris/api/v0/IrisApi.java",
+      "upstream": "src/main/java/net/irisshaders/iris/api/v0/IrisApi.java",
+      "sha256": "9609aa02866e50edd96c73b4cfabc73a1ebd0971d07ce0d0737716951dd27bc9"
+    },
+    {
+      "path": "src/main/java/net/irisshaders/iris/api/v0/IrisApiConfig.java",
+      "upstream": "src/main/java/net/irisshaders/iris/api/v0/IrisApiConfig.java",
+      "sha256": "002100653c036b7d4953ecf3c7be04659cbfc512d6ec9af1eb7d91197790307d"
+    },
+    {
+      "path": "src/main/java/net/irisshaders/iris/api/v0/item/IrisItemLightProvider.java",
+      "upstream": "src/main/java/net/irisshaders/iris/api/v0/item/IrisItemLightProvider.java",
+      "sha256": "48bfe5302b167e213730b19e61b22c401fd66839c663f82002f6b4cb80a32a74"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/utils/MipmapStrategy.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/utils/MipmapStrategy.java",
+      "sha256": "8110e1f3a446b3885a516b56a1c9854258f0c56d04abf685c2f430d337232778"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/ByteBufferBackedInputStream.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/compat/mojang/ByteBufferBackedInputStream.java",
+      "sha256": "b388c24fa6c5481719922683477a2836e10c640bbd9dd0453082a8b197b25098"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/tesr/TesrInstancingPipeline.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/tesr/TesrInstancingPipeline.java",
+      "sha256": "0b0caa3e8d7c3842f27a97237a3ed8b5827390e46bf307e69e3f1acc28cc423e"
+    },
+    {
+      "path": "src/main/java/com/gtnewhorizons/angelica/rendering/TextureSamplers.java",
+      "upstream": "src/main/java/com/gtnewhorizons/angelica/rendering/TextureSamplers.java",
+      "sha256": "61808af4c146eb0c6db53bfd0dbfa450fd685f99358fed23cd01f58e0e1c46cc"
+    }
+  ]
+}

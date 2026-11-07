@@ -1,0 +1,20 @@
+--- a/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/CompatShaderTransformer.java
++++ b/glsm/src/main/java/com/gtnewhorizons/angelica/glsm/CompatShaderTransformer.java
+@@ -179,7 +179,7 @@
+     }
+ 
+     static ShaderDiskCache.Key diskKey(String source, boolean isFragment) {
+-        return ShaderDiskCache.key("compat").str(source).b(isFragment).i(minGlslVersion());
++        return ShaderDiskCache.key("compat-normal-scale-v1").str(source).b(isFragment).i(minGlslVersion());
+     }
+ 
+     public static boolean isCoreShader(String source) {
+@@ -325,6 +325,8 @@
+ 
+         // Expression replacements
+         transformer.replaceExpression("gl_ModelViewProjectionMatrix", "(angelica_ProjectionMatrix * angelica_ModelViewMatrix)");
++        // Preserve the accepted compatibility-driver uniform value (DJ3 normal-reference-a3).
++        transformer.replaceExpression("gl_NormalScale", "1.0");
+         transformer.replaceExpression("gl_TextureMatrix[0]", "mat4(1.0)");
+         transformer.replaceExpression("gl_TextureMatrix[1]", "angelica_LightmapTextureMatrix");
+         transformer.replaceExpression(

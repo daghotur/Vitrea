@@ -1,0 +1,51 @@
+name: Bug report
+description: Something renders wrong, crashes or hangs
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach logs as files. Minecraft logs contain your player name: remove anything you do not want to make public.
+  - type: input
+    id: vitrea
+    attributes:
+      label: Vitrea version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Cleanroom, Java, GPU and driver, operating system
+      placeholder: "Cleanroom 0.7.14-alpha, Zulu 25.0.3, RTX 3080 / 615.78.08, Arch Linux on Wayland"
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Shader pack and profile
+      placeholder: "Complementary Reimagined r5.8.1, HIGH"
+  - type: textarea
+    id: mods
+    attributes:
+      label: Modpack or mod list
+      description: The modpack name and version, or the list of jars in mods/.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you saw. Screenshots help for rendering bugs.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Drop logs/latest.log and the crash report here. For hangs, add a thread dump (jstack).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The Forge splash is off (enabled=false in config/splash.properties)
+        - label: The problem also happens with shaders off (press K)

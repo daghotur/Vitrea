@@ -1,0 +1,144 @@
+// Vitrea Core: GLSM with the native LWJGL 3 backend for Cleanroom 1.12.2 (modid glsmspike).
+// ../build is filled by ../build.py: pinned Maven jars in deps/, patched GLSM and backend in upstream/.
+// RFG 1.4.2, Forge 2860 only for its API, JDK 21. Celeritas is not bundled: one copy comes from forge122.
+plugins {
+    id 'java'
+    id 'com.gtnewhorizons.retrofuturagradle' version '1.4.2'
+}
+
+def vitrea = new Properties()
+file('../vitrea.properties').withInputStream { vitrea.load(it) }
+def deps = file('../build/deps')
+def upstream = file('../build/upstream')
+def glsm = file("${upstream}/glsm-2.2.44-p0005.jar")
+def backend = file("${upstream}/lwjgl3-backend-2.2.44-cleanroom-p0002.jar")
+
+group = 'vitrea'
+version = vitrea.version
+base {
+    archivesName = 'vitrea-core'
+}
+
+java {
+    toolchain {
+        // glsm 2.2.44 is class file 65; Cleanroom runs Java 25 and reads it as is
+        languageVersion.set(JavaLanguageVersion.of(21))
+        vendor.set(JvmVendorSpec.AZUL)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+minecraft {
+    mcVersion = '1.12.2'
+    username = 'Developer'
+    // embedded jars keep their constant pools: their groups are excluded from reobf
+    groupsToExcludeFromAutoReobfMapping.addAll([
+            'com.gtnewhorizons.angelica',
+            'com.gtnewhorizon.gtnhlib',
+            'net.minecraftforge.eventbus',
+            'org.taumc',
+            'org.antlr',
+            'org.anarres',
+            'org.embeddedt',
+            'org.joml'
+    ])
+}
+
+repositories {
+    maven {
+        name 'MinecraftForge Maven'
+        url 'https://maven.minecraftforge.net'
+        content {
+            includeGroup 'net.minecraftforge'
+        }
+    }
+    maven {
+        name 'Cleanroom Maven'
+        url 'https://maven.cleanroommc.com'
+    }
+    maven {
+        name 'GTNH Maven'
+        url 'https://nexus.gtnewhorizons.com/repository/public/'
+    }
+}
+
+dependencies {
+    compileOnly('net.minecraftforge:forge:1.12.2-14.23.5.2860:universal') {
+        transitive = false
+    }
+    // IEarlyMixinLoader API, the same one Cleanroom ships as its builtin mixinbooter
+    def mixinSpec = modUtils.enableMixins('zone.rong:mixinbooter:9.1', 'mixins.glsmspike-cr.refmap.json')
+    api(mixinSpec) {
+        transitive = false
+    }
+    annotationProcessor(mixinSpec) {
+        transitive = false
+    }
+    annotationProcessor 'org.ow2.asm:asm-debug-all:5.2'
+    annotationProcessor 'com.google.guava:guava:30.0-jre'
+    annotationProcessor 'com.google.code.gson:gson:2.8.9'
+
+    compileOnly files(glsm)
+    compileOnly files("${deps}/eventbus-7.0-beta.15.jar")
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('mcmod.info') { expand version: project.version }
+}
+
+// GTNHLib classes GLSM reaches at runtime; the rest of GTNHLib is not shipped
+def closurePaths = file('gtnhlib-closure.txt').readLines('UTF-8').findAll { it.trim() }.collect {
+    it.replace('.', '/') + '.class'
+}
+
+jar {
+    manifest {
+        attributes(
+                'FMLCorePlugin': 'glsmspike.core.CrCoremod',
+                'FMLCorePluginContainsFMLMod': 'true',
+                'ForceLoadAsMod': 'true',
+                'Multi-Release': 'true'
+        )
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+
+    from(files('../LICENSE', '../COPYING', '../NOTICE.md')) {
+        into 'META-INF'
+    }
+    from('../licenses') {
+        into 'META-INF/licenses'
+    }
+    from({ zipTree(glsm) }) {
+        exclude 'META-INF/MANIFEST.MF'
+    }
+    from({ zipTree(backend) }) {
+        exclude 'META-INF/MANIFEST.MF'
+    }
+    from({ zipTree("${deps}/GTNHLib-0.11.36-dev.jar") }) {
+        include closurePaths
+        include closurePaths.collect { 'META-INF/versions/17/' + it }
+        exclude 'META-INF/MANIFEST.MF'
+    }
+    ['eventbus-7.0-beta.15.jar', 'glsl-transformation-lib-0.2.0-33.g3ec381e.jar', 'antlr4-runtime-4.13.2.jar',
+     'jcpp-1.4.14.jar'].each { lib ->
+        from({ zipTree("${deps}/${lib}") }) {
+            exclude 'META-INF/MANIFEST.MF'
+            exclude 'module-info.class'
+        }
+    }
+    from({ zipTree("${deps}/joml-1.10.8.jar") }) {
+        exclude 'META-INF/MANIFEST.MF'
+        exclude 'module-info.class'
+    }
+}
+
+// Stable entry order in the jar RFG reobfuscates; build.py fixes the timestamps of the result.
+// Only this task: re-packing RFG's own Minecraft jars breaks reobf lookups in a running daemon.
+tasks.named('jar') {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
